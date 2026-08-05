@@ -21,7 +21,7 @@
 <h1>Datenschutzerklärung</h1>
 
 <p><strong>VIFT Intervals</strong><br>
-Stand: Juni 2026</p>
+Stand: August 2026 · Version 2.0</p>
 
 <hr>
 
@@ -80,38 +80,69 @@ Telefon: +49 152 01982502</p>
 
 <h3>3.2 Profil- und Leistungsdaten (Firestore)</h3>
 
-<p>Im Rahmen der App-Nutzung verarbeiten wir folgende personenbezogene Daten:</p>
+<p>Wir verarbeiten die folgenden Daten:</p>
 
+<p><strong>Stammdaten</strong></p>
 <ul>
 <li>Name</li>
-<li>Gewicht und Körpergröße</li>
+<li>E-Mail-Adresse</li>
 <li>Geburtsdatum</li>
 <li>Geschlecht</li>
-<li>Sportart und Spielposition</li>
-<li>VIFT-Werte (Leistungsdiagnostik)</li>
-<li>Trainingsdaten und Trainingsverlauf</li>
+<li>Gewicht</li>
+<li>Größe</li>
+<li>Sportart</li>
+<li>Spielposition</li>
+<li>Athletenniveau</li>
+<li>Rolle (Athlet oder Trainer)</li>
 </ul>
 
-<p><strong>Zweck:</strong> Trainingssteuerung, Leistungsdiagnostik, Erstellung personalisierter Trainingspläne, Darstellung im Coach-Dashboard (sofern vom Athleten freigegeben).</p>
+<p><strong>Leistungsdiagnostik</strong></p>
+<ul>
+<li>VIFT-Werte</li>
+<li>Sprintzeiten 20 m und 30 m</li>
+<li>maximale Sprintgeschwindigkeit</li>
+<li>Messquelle der Sprintzeit</li>
+<li>MSS-Quelle</li>
+</ul>
 
-<p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung), Art. 6 Abs. 1 lit. a DSGVO (Einwilligung für die Trainer-Freigabe).</p>
+<p><strong>Trainingsdurchführung</strong></p>
+<ul>
+<li>Sessions je Disziplin</li>
+<li>einzelne Wiederholungen mit Zeiten und Zielzeiten</li>
+<li>subjektives Belastungsempfinden (RPE) je Wiederholung und je Session</li>
+<li>Ermüdungs-, Streuungs- und Miss-Kennzahlen</li>
+<li>Saisonphase</li>
+<li>Trainingszuweisungen samt Antworten</li>
+</ul>
+
+<p><strong>Einsatzzeiten</strong></p>
+<ul>
+<li>Spielminuten</li>
+<li>Spieltage</li>
+</ul>
+
+<p><strong>Technische Metadaten</strong></p>
+<ul>
+<li>Gerätemodell, Betriebssystemversion und App-Version je Session</li>
+<li>Geräte-ID des letzten Logins</li>
+<li>Push-Token</li>
+</ul>
+
+<p><strong>Zweck:</strong> Trainingssteuerung, Leistungsdiagnostik, Erstellung personalisierter Trainingspläne, Darstellung im Coach-Dashboard.</p>
+
+<p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung), für die Gesundheitsdaten nach Ziffer 4 zusätzlich Art. 9 Abs. 2 lit. a DSGVO (ausdrückliche Einwilligung).</p>
 
 <p>Diese Daten werden in <strong>Google Firestore</strong> gespeichert, einem Datenbankdienst von Google Ireland Limited. Die Server können sich in der EU oder in den USA befinden. Die Übermittlung erfolgt auf Grundlage von Standardvertragsklauseln gemäß Art. 46 Abs. 2 lit. c DSGVO.</p>
 
-<h3>3.3 Coach-Dashboard und Weitergabe an Trainer</h3>
+<h3>3.3 Trainerzugriff auf Trainings- und Leistungsdaten</h3>
 
-<p>Athleten haben die Möglichkeit, einem Trainer oder Coach den Zugriff auf ihre Profil- und Leistungsdaten zu gewähren. Dies geschieht ausschließlich durch eine aktive, freiwillige Einwilligung des Athleten innerhalb der App (Freigabe-Checkbox).</p>
+<p>Tritt ein Athlet einem Team bei, erhält der Trainer dieses Teams Zugriff auf die Trainings- und Leistungsdaten des Athleten. Der Trainer sieht Trainingsdaten, KPI-Auswertungen und Trendverläufe seiner Teammitglieder.</p>
 
-<p>Der Trainer erhält Zugriff auf:</p>
+<p>Der Zugriff ist Bestandteil der Teammitgliedschaft.</p>
 
-<ul>
-<li>Name, Alter, Gewicht, Größe, Sportart, Spielposition</li>
-<li>VIFT-Werte und Trainingsdaten</li>
-</ul>
+<p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung). Für die Gesundheitsdaten nach Ziffer 4 zusätzlich die ausdrückliche Einwilligung nach Art. 9 Abs. 2 lit. a DSGVO.</p>
 
-<p><strong>Zweck:</strong> Unterstützung der sportlichen Trainingssteuerung durch berechtigte Trainer, Coaches und Vereine.</p>
-
-<p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung). Die Einwilligung kann jederzeit widerrufen werden, indem der Athlet die Freigabe in den App-Einstellungen entzieht.</p>
+<p>Es gibt keine separat widerrufbare Trainerfreigabe. Der Widerruf erfolgt, indem der Athlet das Team verlässt. Mit dem Austritt endet der Zugriff des Trainers sowohl auf künftige als auch auf bereits vorhandene Daten des Athleten.</p>
 
 <h3>3.4 Zahlungsabwicklung (Stripe)</h3>
 
@@ -135,45 +166,93 @@ Telefon: +49 152 01982502</p>
 
 <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung).</p>
 
-<h3>3.6 Lokale Gerätespeicherung (SharedPreferences)</h3>
+<h3>3.6 Lokale Speicherung auf dem Gerät</h3>
 
-<p>Die App speichert bestimmte Einstellungen und Nutzerpräferenzen lokal auf dem Gerät des Nutzers (z. B. Login-Status, App-Einstellungen) mittels der Funktion „SharedPreferences" des Betriebssystems.</p>
+<p>Die App speichert folgende Daten lokal auf dem Gerät:</p>
 
-<p><strong>Zweck:</strong> Verbesserung der Nutzererfahrung, lokale Speicherung von Sitzungsdaten.</p>
+<ul>
+<li>Einstellungen und Nutzerpräferenzen (z. B. Login-Status, App-Einstellungen)</li>
+<li>bei Trainern: eine lokale Offline-Datenbank (SQLite) mit den Athletendaten des eigenen Teams (Stammdaten, Sessions, Wiederholungen) für die Offline-Nutzung</li>
+<li>bei Trainern: lokal gespeicherte Trainingsvorlagen und Einsatzzeiten</li>
+<li>optional die Zugangsdaten im verschlüsselten Schlüsselspeicher des Betriebssystems, sofern die Option „Anmeldedaten speichern" aktiviert wurde</li>
+<li>die Geräte-ID in den lokalen Einstellungen</li>
+</ul>
+
+<p><strong>Zweck:</strong> Verbesserung der Nutzererfahrung, Offline-Nutzung des Coach-Dashboards, lokale Speicherung von Sitzungsdaten.</p>
 
 <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung), Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer nutzerfreundlichen App).</p>
 
 <p>Diese Daten werden ausschließlich lokal auf dem Gerät gespeichert und nicht an Dritte übermittelt.</p>
 
-<h3>3.7 Wissenschaftliche Nutzung anonymisierter Daten</h3>
+<h3>3.7 Wissenschaftliche Auswertung anonymisierter Daten</h3>
 
-<p>Wir nutzen vollständig anonymisierte und randomisierte Datensätze für wissenschaftliche Zwecke. Die anonymisierten Datensätze enthalten ausschließlich:</p>
+<p>Eine wissenschaftliche Auswertung ist vorgesehen. Im laufenden Betrieb findet derzeit keine wissenschaftliche Zweitverarbeitung statt. Auslöser ist ausschließlich die Kontolöschung: Beim Löschen eines Kontos erzeugen wir einen anonymisierten Datensatz.</p>
+
+<p>Der anonymisierte Datensatz enthält:</p>
 
 <ul>
 <li>Geschlecht</li>
 <li>Altersgruppe</li>
 <li>Gewicht und Körpergröße</li>
 <li>Sportart und Spielposition</li>
-<li>Leistungsdaten (VIFT-Werte, Trainingsdaten)</li>
+<li>Trainings- und Leistungsdaten ohne Personenbezug</li>
 </ul>
 
 <p>Diese Daten lassen <strong>keinerlei Rückschlüsse auf einzelne Personen</strong> zu. Es handelt sich nach der Anonymisierung nicht mehr um personenbezogene Daten im Sinne der DSGVO (Erwägungsgrund 26 DSGVO).</p>
 
 <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Verbesserung der Trainingsmethodik und wissenschaftlichen Erkenntnisgewinnung im Sport).</p>
 
+<h3>3.8 Push-Benachrichtigungen (Firebase Cloud Messaging)</h3>
+
+<p>Die App nutzt <strong>Firebase Cloud Messaging</strong> von Google Ireland Limited, um Trainingszuweisungen und Hinweise des Trainers als Push-Benachrichtigung zuzustellen.</p>
+
+<p>Verarbeitete Daten: Push-Token, Plattform, Geräte-ID.</p>
+
+<p><strong>Zweck:</strong> Zustellung von Trainingszuweisungen und Hinweisen des Trainers.</p>
+
+<p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung über die Systemabfrage zur Benachrichtigungsberechtigung).</p>
+
+<p>Sie können diese Einwilligung jederzeit über die Systemeinstellungen Ihres Geräts widerrufen.</p>
+
+<p>Empfänger: Google Ireland Limited.</p>
+
+<h3>3.9 Fehlerdiagnose (Firebase Crashlytics)</h3>
+
+<p>Die App nutzt <strong>Firebase Crashlytics</strong> von Google Ireland Limited, um die Stabilität der App zu überwachen und Fehler zu beheben.</p>
+
+<p>Verarbeitete Daten: Gerätemodell, Betriebssystemversion, Zeitpunkt des Fehlers, Fehlerbericht mit Stacktrace, Installationskennung.</p>
+
+<p><strong>Zweck:</strong> Sicherstellung einer funktionsfähigen App.</p>
+
+<p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer funktionsfähigen App).</p>
+
+<p>Diese Verarbeitung ist nicht über einen Schalter in der App deaktivierbar. Sie haben das Recht, dieser Verarbeitung nach Art. 21 DSGVO zu widersprechen; wenden Sie sich hierzu an alexander-braun@mbbraun.de.</p>
+
+<p>Empfänger: Google Ireland Limited.</p>
+
 <hr>
 
 <h2>4. Besondere Kategorien personenbezogener Daten</h2>
 
-<p>Die in der App erfassten Gesundheits- und Leistungsdaten (Gewicht, Größe, Trainingsleistung, VIFT-Werte) können im Kontext des Leistungssports als Gesundheitsdaten im Sinne von Art. 9 DSGVO einzustufen sein.</p>
+<p>Folgende Daten stufen wir im Kontext des Leistungssports als Gesundheitsdaten im Sinne von Art. 9 DSGVO ein: Gewicht, Größe, Geburtsdatum, VIFT-Leistungswerte, Sprintzeiten und maximale Sprintgeschwindigkeit, subjektives Belastungsempfinden (RPE), Ermüdungs- und Streuungskennzahlen, Einsatzzeiten.</p>
 
-<p>Die Verarbeitung dieser Daten erfolgt auf Grundlage Ihrer ausdrücklichen Einwilligung gemäß Art. 9 Abs. 2 lit. a DSGVO, die Sie beim Onboarding erteilen. Sie können diese Einwilligung jederzeit widerrufen.</p>
+<p>Die Verarbeitung dieser Daten erfolgt auf Grundlage Ihrer ausdrücklichen Einwilligung gemäß Art. 9 Abs. 2 lit. a DSGVO, die Sie beim Onboarding erteilen:</p>
+
+<p>„Ich willige ausdrücklich in die Verarbeitung meiner Gesundheits- und Körperdaten ein (Gewicht, Größe, Geburtsdatum, VIFT-Leistungswerte, Sprintzeiten und maximale Sprintgeschwindigkeit, subjektives Belastungsempfinden (RPE), Ermüdungs- und Streuungskennzahlen, Einsatzzeiten)."</p>
+
+<p>Sie können diese Einwilligung jederzeit widerrufen.</p>
 
 <hr>
 
 <h2>5. Minderjährige</h2>
 
-<p>Unsere App richtet sich auch an minderjährige Nutzer im Sportbereich (z. B. Nachwuchsathleten in Vereinen). Für Nutzer unter 16 Jahren ist die Einwilligung eines Erziehungsberechtigten erforderlich. Wir empfehlen Eltern und Erziehungsberechtigten, die App-Nutzung ihrer Kinder zu begleiten.</p>
+<p>Unsere App richtet sich auch an minderjährige Nutzer im Sportbereich (z. B. Nachwuchsathleten in Vereinen). Das Mindestalter für die Nutzung beträgt 13 Jahre.</p>
+
+<p>Für Nutzer unter 16 Jahren erheben und speichern wir die E-Mail-Adresse eines Erziehungsberechtigten. An diese Adresse senden wir eine Bestätigungsmail mit einem Einmal-Link, der 7 Tage gültig ist. Erst nach Bestätigung über diesen Link kann der Minderjährige die App nutzen.</p>
+
+<p>Es findet keine Identitätsprüfung des Erziehungsberechtigten statt.</p>
+
+<p>Der Erziehungsberechtigte ist selbst betroffene Person im Sinne der DSGVO. Wir informieren ihn in der Bestätigungsmail über die Verarbeitung seiner E-Mail-Adresse gemäß Art. 14 DSGVO.</p>
 
 <p>Wir erheben bewusst keine über den App-Zweck hinausgehenden Daten von Minderjährigen.</p>
 
@@ -199,8 +278,12 @@ Telefon: +49 152 01982502</p>
 </thead>
 <tbody>
 <tr><td>Google / Firebase</td><td>Authentifizierung, Datenbank, Cloud Functions</td><td>EU / USA</td><td>Standardvertragsklauseln</td></tr>
+<tr><td>Google Ireland Limited</td><td>Firebase Cloud Messaging (Push-Zustellung)</td><td>EU / USA</td><td>Standardvertragsklauseln</td></tr>
+<tr><td>Google Ireland Limited</td><td>Firebase Crashlytics (Fehlerdiagnose)</td><td>EU / USA</td><td>Standardvertragsklauseln</td></tr>
+<tr><td>Google Ireland Limited</td><td>Firebase App Check / Play Integrity / App Attest (Missbrauchsabwehr)</td><td>EU / USA</td><td>Standardvertragsklauseln</td></tr>
+<tr><td>Google Ireland Limited (Gmail)</td><td>Versand der Bestätigungsmail an Erziehungsberechtigte</td><td>EU / USA</td><td>Standardvertragsklauseln</td></tr>
 <tr><td>Stripe</td><td>Zahlungsabwicklung</td><td>EU / USA</td><td>Standardvertragsklauseln</td></tr>
-<tr><td>Trainer / Coaches</td><td>Coach-Dashboard (nur mit Einwilligung)</td><td>DE / EU</td><td>Einwilligung des Athleten</td></tr>
+<tr><td>Trainer / Coaches</td><td>Trainings- und Leistungsdaten der eigenen Teammitglieder</td><td>DE / EU</td><td>Vertragserfüllung (Teammitgliedschaft)</td></tr>
 </tbody>
 </table>
 
@@ -210,7 +293,7 @@ Telefon: +49 152 01982502</p>
 
 <h2>8. Übermittlung in Drittländer</h2>
 
-<p>Einige der von uns eingesetzten Dienstleister (Google/Firebase, Stripe) haben ihren Sitz in den USA oder verarbeiten Daten auf US-amerikanischen Servern. Die USA gelten nach EU-Recht als Drittland ohne gleichwertiges Datenschutzniveau.</p>
+<p>Einige der von uns eingesetzten Dienstleister haben ihren Sitz in den USA oder verarbeiten Daten auf US-amerikanischen Servern. Dazu zählen Google/Firebase — einschließlich Firebase Cloud Messaging, Firebase Crashlytics und Firebase App Check —, der Gmail-Versand der Bestätigungsmail an Erziehungsberechtigte sowie Stripe. Die USA gelten nach EU-Recht als Drittland ohne gleichwertiges Datenschutzniveau.</p>
 
 <p>Die Übermittlung erfolgt auf Grundlage geeigneter Garantien gemäß Art. 46 DSGVO, insbesondere auf Basis von <strong>EU-Standardvertragsklauseln (SCC)</strong>. Zusätzlich sind einige dieser Anbieter unter dem <strong>EU-U.S. Data Privacy Framework</strong> zertifiziert.</p>
 
@@ -225,8 +308,12 @@ Telefon: +49 152 01982502</p>
 <tbody>
 <tr><td>Konto- und Profildaten</td><td>Bis zur Kontolöschung</td></tr>
 <tr><td>Trainingsdaten und VIFT-Werte</td><td>Bis zur Kontolöschung</td></tr>
+<tr><td>Team- und Trainingsdaten</td><td>Unbegrenzt bis zur Kontolöschung; nach Ablauf einer Trainerlizenz erfolgt keine automatische Löschung, damit eine Reaktivierung möglich bleibt</td></tr>
+<tr><td>Push-Token</td><td>Bis zum Widerruf der Benachrichtigung oder zur Kontolöschung</td></tr>
+<tr><td>Crash-Berichte</td><td>Gemäß der Aufbewahrungsfrist von Firebase Crashlytics</td></tr>
+<tr><td>Token für die Elterneinwilligung</td><td>7 Tage</td></tr>
 <tr><td>Zahlungs- und Rechnungsdaten</td><td>10 Jahre (§ 147 AO, § 257 HGB)</td></tr>
-<tr><td>Lokale Gerätedaten (SharedPreferences)</td><td>Bis zur App-Deinstallation oder Datenlöschung</td></tr>
+<tr><td>Lokale Gerätedaten (Einstellungen, Offline-Datenbank, ggf. Zugangsdaten)</td><td>Bis zur App-Deinstallation oder Datenlöschung</td></tr>
 <tr><td>Anonymisierte Wissenschaftsdaten</td><td>Unbegrenzt (da kein Personenbezug mehr vorhanden)</td></tr>
 </tbody>
 </table>
@@ -285,13 +372,17 @@ Website: <a href="https://www.ldi.nrw.de">https://www.ldi.nrw.de</a></p>
 
 <p>Wir setzen technische und organisatorische Sicherheitsmaßnahmen ein, um Ihre Daten gegen zufällige oder vorsätzliche Manipulationen, Verlust, Zerstörung oder gegen den Zugriff unberechtigter Personen zu schützen. Unsere Sicherheitsmaßnahmen werden entsprechend der technologischen Entwicklung fortlaufend verbessert.</p>
 
-<p>Die Kommunikation zwischen der App und unseren Servern erfolgt verschlüsselt (TLS/HTTPS). Passwörter werden ausschließlich in gehashter Form gespeichert.</p>
+<p>Die Kommunikation zwischen der App und unseren Servern erfolgt verschlüsselt (TLS/HTTPS). Passwörter werden serverseitig ausschließlich in gehashter Form gespeichert. Wenn Sie die Option „Anmeldedaten speichern" aktivieren, werden Ihre Zugangsdaten zusätzlich im verschlüsselten Schlüsselspeicher Ihres Betriebssystems abgelegt.</p>
+
+<p>Zum Schutz vor Missbrauch setzen wir zusätzlich Firebase App Check mit Play Integrity (Android) und App Attest (iOS) ein.</p>
 
 <hr>
 
 <h2>13. Änderungen dieser Datenschutzerklärung</h2>
 
-<p>Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen unserer Leistungen in der Datenschutzerklärung umzusetzen, z. B. bei der Einführung neuer Services. Für Ihren erneuten Besuch gilt dann die neue Datenschutzerklärung.</p>
+<p>Wesentliche Änderungen dieser Datenschutzerklärung — neue Datenkategorien, neue Empfänger, neue Zwecke oder eine geänderte Rechtsgrundlage — erfordern Ihre erneute Einwilligung. Bis zur Erteilung ist die Nutzung der App gesperrt.</p>
+
+<p>Redaktionelle Änderungen werden Ihnen in der App angezeigt.</p>
 
 <hr>
 
@@ -305,7 +396,7 @@ Telefon: +49 152 01982502</p>
 
 <hr>
 
-<p><em>Stand dieser Datenschutzerklärung: Juni 2026</em><br>
+<p><em>Stand: August 2026 · Version 2.0</em><br>
 <em>VIFT Intervals – Alexander Braun, Solingen</em></p>
 
 <footer style="margin-top: 40px; padding-top: 16px; border-top: 1px solid #eee; font-size: 13px; color: #666;">
@@ -316,4 +407,3 @@ Telefon: +49 152 01982502</p>
 
 </body>
 </html>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
