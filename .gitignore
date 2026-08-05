@@ -1,0 +1,7 @@
+# Interne Arbeitsunterlagen — gehoeren nicht in das oeffentliche GitHub-Pages-Verzeichnis.
+# Achtung: KEIN pauschales *.pdf — das Elternformular (Einwilligung Minderjaehrige)
+# ist ein PDF und muss committet werden koennen (LW-02 / LW-20).
+*.docx
+*.doc
+*.tmp
+~$*

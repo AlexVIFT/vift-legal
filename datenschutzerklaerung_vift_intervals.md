@@ -109,7 +109,7 @@ Diese Daten werden in **Google Firestore** gespeichert, einem Datenbankdienst vo
 
 ### 3.3 Trainerzugriff auf Trainings- und Leistungsdaten
 
-Tritt ein Athlet einem Team bei, erhält der Trainer dieses Teams Zugriff auf die Trainings- und Leistungsdaten des Athleten. Der Trainer sieht Trainingsdaten, KPI-Auswertungen und Trendverläufe seiner Teammitglieder.
+Tritt ein Athlet einem Team bei, erhält der Trainer dieses Teams Zugriff auf die Trainings- und Leistungsdaten des Athleten. Der Trainer sieht Trainingsdaten, KPI-Auswertungen und Trendverläufe seiner Teammitglieder. Sichtbar sind zudem Anzeigename und E-Mail-Adresse, die Angabe, ob der Athlet unter 16 Jahre alt ist, sowie Spielposition, Gewicht und Körpergröße.
 
 Der Zugriff ist Bestandteil der Teammitgliedschaft.
 
@@ -351,7 +351,7 @@ Zum Schutz vor Missbrauch setzen wir zusätzlich Firebase App Check mit Play Int
 
 Wesentliche Änderungen dieser Datenschutzerklärung — neue Datenkategorien, neue Empfänger, neue Zwecke oder eine geänderte Rechtsgrundlage — erfordern Ihre erneute Einwilligung. Bis zur Erteilung ist die Nutzung der App gesperrt.
 
-Redaktionelle Änderungen werden Ihnen in der App angezeigt.
+Redaktionelle Änderungen werden mit dem nächsten Update der App wirksam.
 
 ---
 
