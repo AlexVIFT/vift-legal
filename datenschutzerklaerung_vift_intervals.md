@@ -297,10 +297,10 @@ Sie haben gegenüber uns folgende Rechte hinsichtlich Ihrer personenbezogenen Da
 Sie haben das Recht, eine Bestätigung darüber zu verlangen, ob wir personenbezogene Daten verarbeiten, die Sie betreffen, sowie Auskunft über diese Daten zu erhalten.
 
 ### 10.2 Recht auf Berichtigung (Art. 16 DSGVO)
-Sie haben das Recht, unverzügliche Berichtigung unrichtiger oder unvollständiger personenbezogener Daten zu verlangen. Ihre Profildaten können Sie direkt in der App unter „Profil bearbeiten" anpassen.
+Sie haben das Recht, unverzügliche Berichtigung unrichtiger oder unvollständiger personenbezogener Daten zu verlangen. Ihre Profildaten können Sie direkt in der App anpassen: als Athlet unter **Einstellungen → Profil bearbeiten**, als Trainer unter **Einstellungen → Trainingsprofil**.
 
 ### 10.3 Recht auf Löschung (Art. 17 DSGVO)
-Sie haben das Recht, die Löschung Ihrer personenbezogenen Daten zu verlangen. Die Kontolöschung können Sie direkt in der App unter **Einstellungen → Konto löschen** vornehmen. Mit der Kontolöschung werden alle personenbezogenen Daten gelöscht, soweit keine gesetzliche Aufbewahrungspflicht entgegensteht.
+Sie haben das Recht, die Löschung Ihrer personenbezogenen Daten zu verlangen. Die Kontolöschung können Sie direkt in der App unter **Einstellungen → Aktionen → Account löschen** vornehmen. Mit der Kontolöschung werden alle personenbezogenen Daten gelöscht, soweit keine gesetzliche Aufbewahrungspflicht entgegensteht.
 
 ### 10.4 Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)
 Sie haben das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.
