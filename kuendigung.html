@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verträge hier kündigen – VIFT Intervals</title>
+  <meta name="description" content="Kündigungsseite nach § 312k BGB für Abonnements und Lizenzen von VIFT Intervals. Ohne Anmeldung erreichbar.">
+  <meta name="robots" content="index,follow">
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
+    h1 { color: #1a2744; }
+    h2 { color: #1a2744; border-bottom: 1px solid #F5A623; padding-bottom: 4px; }
+    a { color: #F5A623; }
+    .box { background:#f8f9fc; border:1px solid #e2e6f0; border-radius:8px; padding:16px 20px; margin:16px 0; }
+    fieldset { border:1px solid #e2e6f0; border-radius:8px; padding:16px 20px; margin:20px 0; }
+    legend { color:#1a2744; font-weight:bold; padding:0 6px; }
+    label { display:block; margin:14px 0 4px; font-weight:bold; color:#1a2744; }
+    label .opt { font-weight:normal; color:#555; }
+    input[type=text], input[type=email], input[type=date], select, textarea {
+      width:100%; padding:9px 10px; border:1px solid #ccc; border-radius:6px;
+      font-family:inherit; font-size:1rem; color:#333; background:#fff; box-sizing:border-box;
+    }
+    textarea { min-height:90px; resize:vertical; }
+    .radio-row { margin:6px 0; font-weight:normal; }
+    .radio-row input { margin-right:8px; }
+    .hint { font-size:14px; color:#555; margin-top:4px; }
+    button {
+      font-family:inherit; font-size:1.05rem; font-weight:bold; cursor:pointer;
+      background:#F5A623; color:#1a2744; border:none; border-radius:6px; padding:14px 28px; margin-top:8px;
+    }
+    button:hover { background:#FFC85A; }
+    button.secondary { background:#fff; color:#1a2744; border:1px solid #ccc; font-weight:normal; font-size:.95rem; padding:10px 18px; }
+    button.secondary:hover { background:#f8f9fc; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline:2px solid #1a2744; outline-offset:2px;
+    }
+    #status { margin-top:16px; font-size:.97rem; min-height:1.4em; }
+    #status[data-state="ok"]  { color:#1d7a4c; }
+    #status[data-state="err"] { color:#b3261e; }
+    footer { margin-top:40px; border-top:1px solid #e2e6f0; padding-top:16px; font-size:14px; color:#555; }
+  </style>
+</head>
+<body>
+
+<h1>Verträge hier kündigen</h1>
+
+<p><strong>VIFT Intervals</strong> – Alexander Braun<br>
+Stand: September 2026</p>
+
+<p>Über dieses Formular kündigen Sie Ihr Athleten-Abonnement oder Ihre Team- beziehungsweise
+Verbandslizenz. Eine Anmeldung ist dafür nicht nötig.</p>
+
+<div class="box">
+  <p style="margin:0"><strong>Nicht zu verwechseln mit der Kontolöschung.</strong> Wenn Sie Ihr Konto
+  und Ihre Daten löschen möchten, nutzen Sie
+  <a href="kontoloeschung.html">Konto und Daten löschen</a>. Die Kündigung beendet den Vertrag,
+  nicht das Konto.</p>
+</div>
+
+<h2>Kündigungsformular</h2>
+
+<form id="kuendigung-form" novalidate>
+
+  <fieldset>
+    <legend>1. Art der Kündigung</legend>
+    <div class="radio-row">
+      <label style="font-weight:normal; display:inline">
+        <input type="radio" name="art" value="ordentlich" checked> Ordentliche Kündigung
+      </label>
+    </div>
+    <div class="radio-row">
+      <label style="font-weight:normal; display:inline">
+        <input type="radio" name="art" value="ausserordentlich"> Außerordentliche Kündigung
+      </label>
+    </div>
+    <label for="grund">Kündigungsgrund <span class="opt">(nur bei außerordentlicher Kündigung)</span></label>
+    <textarea id="grund" name="grund"></textarea>
+  </fieldset>
+
+  <fieldset>
+    <legend>2. Welcher Vertrag</legend>
+    <label for="vertragsart">Vertrag</label>
+    <select id="vertragsart" name="vertragsart">
+      <option>Athleten-Abonnement, monatlich</option>
+      <option>Athleten-Abonnement, jährlich</option>
+      <option>Teamlizenz Handball</option>
+      <option>Teamlizenz Fußball</option>
+      <option>Verbandslizenz</option>
+      <option>Zusatz-Athletenplätze</option>
+      <option>anderer Vertrag</option>
+    </select>
+    <label for="vertragskennung">Vertragskennung <span class="opt">(optional)</span></label>
+    <input type="text" id="vertragskennung" name="vertragskennung"
+           placeholder="Lizenzcode, Bestellnummer oder Teamname">
+    <p class="hint">Hilft bei der Zuordnung, ist aber keine Bedingung für die Kündigung.</p>
+  </fieldset>
+
+  <fieldset>
+    <legend>3. Wer kündigt</legend>
+    <label for="name">Vor- und Nachname</label>
+    <input type="text" id="name" name="name" autocomplete="name" required>
+    <label for="email">E-Mail-Adresse des Vertragskontos</label>
+    <input type="email" id="email" name="email" autocomplete="email" required>
+    <label for="anschrift">Anschrift <span class="opt">(optional)</span></label>
+    <textarea id="anschrift" name="anschrift" autocomplete="street-address"></textarea>
+  </fieldset>
+
+  <fieldset>
+    <legend>4. Zeitpunkt der Beendigung</legend>
+    <div class="radio-row">
+      <label style="font-weight:normal; display:inline">
+        <input type="radio" name="zeitpunkt" value="naechstmoeglich" checked> Zum nächstmöglichen Zeitpunkt
+      </label>
+    </div>
+    <div class="radio-row">
+      <label style="font-weight:normal; display:inline">
+        <input type="radio" name="zeitpunkt" value="datum"> Zum folgenden Datum
+      </label>
+    </div>
+    <label for="datum">Datum</label>
+    <input type="date" id="datum" name="datum">
+  </fieldset>
+
+  <fieldset>
+    <legend>5. Bestätigung</legend>
+    <label for="bestaetigung-mail">E-Mail-Adresse für die Bestätigung</label>
+    <input type="email" id="bestaetigung-mail" name="bestaetigungMail" autocomplete="email" required>
+    <p class="hint">An diese Adresse geht die Bestätigung mit Inhalt, Datum und Uhrzeit des Eingangs
+    sowie dem Zeitpunkt, zu dem der Vertrag endet.</p>
+  </fieldset>
+
+  <button type="submit">Jetzt kündigen</button>
+  <p id="status" role="status" aria-live="polite"></p>
+
+  <p style="margin-top:24px">
+    <button type="button" class="secondary" id="copy-btn">Angaben als Textdatei sichern</button>
+  </p>
+  <p class="hint">Damit speichern Sie Ihre Kündigungserklärung mit Datum und Uhrzeit auf Ihrem Gerät.</p>
+</form>
+
+<h2>Kündigung auf anderem Weg</h2>
+
+<p>Sie können auch formlos kündigen, per E-Mail an
+<a href="mailto:alexander-braun@mbbraun.de?subject=K%C3%BCndigung%20-%20VIFT%20Intervals">alexander-braun@mbbraun.de</a>
+oder per Post an die im <a href="impressum.html">Impressum</a> genannte Anschrift. Maßgeblich ist der
+Eingang der Erklärung, nicht der gewählte Weg.</p>
+
+<footer>
+  <p><a href="index.html">Rechtliches</a> ·
+     <a href="impressum.html">Impressum</a> ·
+     <a href="agb.html">AGB</a> ·
+     <a href="widerrufsbelehrung.html">Widerrufsbelehrung</a> ·
+     <a href="kontoloeschung.html">Konto und Daten löschen</a></p>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ══════════════════════════════════════════════════════════════════════
+     Endpunkt für die Kündigungserklärung.
+     Leer  → der Button baut eine mailto-Nachricht mit allen Pflichtangaben.
+     Gesetzt → POST (FormData) an diese URL.
+
+     ⚠️ RECHTLICHER VORBEHALT — vor dem Verkaufsstart klären (LW-26 / LEGWEB-4):
+     Der mailto-Rückfall ist eine Übergangslösung und genügt § 312k BGB
+     höchstwahrscheinlich NICHT. Die Vorschrift verlangt, dass die Erklärung über
+     die Schaltfläche selbst übermittelt wird und der Anbieter den Eingang
+     unverzüglich in Textform bestätigt — mit Inhalt, Datum und Uhrzeit des
+     Eingangs und dem Zeitpunkt der Vertragsbeendigung (§ 312k Abs. 4). Ein
+     mailto setzt ein eingerichtetes Mailprogramm voraus und erzeugt beim
+     Anbieter keinen protokollierten Eingang.
+     Diese Seite ist deshalb ein Entwurf und ersetzt keine anwaltliche Prüfung.
+     ══════════════════════════════════════════════════════════════════════ */
+  var KUENDIGUNG_ENDPOINT = '';
+
+  var EMPFAENGER = 'alexander-braun@mbbraun.de';
+
+  var form   = document.getElementById('kuendigung-form');
+  var status = document.getElementById('status');
+
+  function say(msg, state){
+    status.textContent = msg;
+    if (state) { status.setAttribute('data-state', state); }
+    else { status.removeAttribute('data-state'); }
+  }
+
+  function sammeln(){
+    var fd = new FormData(form);
+    var art = fd.get('art');
+    var zp  = fd.get('zeitpunkt');
+    return {
+      art:              art === 'ausserordentlich' ? 'außerordentliche Kündigung' : 'ordentliche Kündigung',
+      grund:            (fd.get('grund') || '').toString().trim(),
+      vertragsart:      (fd.get('vertragsart') || '').toString().trim(),
+      vertragskennung:  (fd.get('vertragskennung') || '').toString().trim(),
+      name:             (fd.get('name') || '').toString().trim(),
+      email:            (fd.get('email') || '').toString().trim(),
+      anschrift:        (fd.get('anschrift') || '').toString().trim(),
+      zeitpunkt:        zp === 'datum' ? ((fd.get('datum') || '').toString().trim() || 'kein Datum angegeben')
+                                       : 'zum nächstmöglichen Zeitpunkt',
+      bestaetigungMail: (fd.get('bestaetigungMail') || '').toString().trim(),
+      erstelltAm:       new Date().toLocaleString('de-DE')
+    };
+  }
+
+  function alsText(d){
+    return [
+      'Kündigungserklärung — VIFT Intervals',
+      'Erstellt am: ' + d.erstelltAm,
+      '',
+      'Art der Kündigung: ' + d.art,
+      d.grund ? 'Kündigungsgrund: ' + d.grund : null,
+      'Vertrag: ' + d.vertragsart,
+      d.vertragskennung ? 'Vertragskennung: ' + d.vertragskennung : null,
+      '',
+      'Name: ' + d.name,
+      'E-Mail des Vertragskontos: ' + d.email,
+      d.anschrift ? 'Anschrift: ' + d.anschrift : null,
+      '',
+      'Beendigung: ' + d.zeitpunkt,
+      'Bestätigung an: ' + d.bestaetigungMail
+    ].filter(Boolean).join('\n');
+  }
+
+  function pruefen(){
+    var d = sammeln();
+    if (!d.name || !d.email || !d.bestaetigungMail){
+      say('Name, E-Mail des Vertragskontos und E-Mail für die Bestätigung werden gebraucht.', 'err');
+      var inv = form.querySelector(':invalid');
+      if (inv) { inv.focus(); }
+      return null;
+    }
+    return d;
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var d = pruefen();
+    if (!d) { return; }
+
+    if (!KUENDIGUNG_ENDPOINT){
+      var href = 'mailto:' + EMPFAENGER
+               + '?subject=' + encodeURIComponent('Kündigung – VIFT Intervals – ' + d.name)
+               + '&body='    + encodeURIComponent(alsText(d));
+      window.location.href = href;
+      say('Das Mailprogramm sollte sich jetzt mit der fertigen Kündigung öffnen. Bitte abschicken. '
+        + 'Falls sich nichts öffnet, senden Sie den gesicherten Text an ' + EMPFAENGER + '.');
+      return;
+    }
+
+    say('Wird übermittelt …');
+    fetch(KUENDIGUNG_ENDPOINT, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    }).then(function(res){
+      if (!res.ok) { throw new Error('HTTP ' + res.status); }
+      say('Die Kündigung ist eingegangen. Die Bestätigung geht an ' + d.bestaetigungMail + '.', 'ok');
+    }).catch(function(){
+      say('Die Übermittlung hat nicht geklappt. Bitte senden Sie den gesicherten Text an ' + EMPFAENGER + '.', 'err');
+    });
+  });
+
+  document.getElementById('copy-btn').addEventListener('click', function(){
+    var d = pruefen();
+    if (!d) { return; }
+    var blob = new Blob([alsText(d)], { type: 'text/plain;charset=utf-8' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'kuendigung-vift-intervals.txt';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    URL.revokeObjectURL(a.href);
+    say('Die Datei mit Datum und Uhrzeit liegt jetzt in Ihren Downloads.');
+  });
+
+})();
+</script>
+
+</body>
+</html>
