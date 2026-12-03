@@ -373,7 +373,7 @@ Beim In-App-Kauf (Ziffer 3.4) verarbeitet Apple Daten in eigener Verantwortung; 
 | Nachweis der Elterneinwilligung sowie Name und E-Mail-Adresse eines Erziehungsberechtigten (Ziffer 5) | Bis zur Kontolöschung, soweit keine gesetzliche Aufbewahrungspflicht entgegensteht |
 | Zahlungs- und Rechnungsdaten | 10 Jahre (§ 147 AO, § 257 HGB) — auch über eine Kontolöschung hinaus |
 | Lizenzcode- und Bestelldaten (Leistungsumfang, Käufer-E-Mail, Bestell- und Zahlungsreferenz, Ausgabezeitpunkt, Ende des Einlösefensters, Status, Einlösezeitpunkt) | In der Regel 10 Jahre ab Ende des Kalenderjahres, in dem das Einlösefenster endet (§ 147 AO) — auch über eine Kontolöschung hinaus |
-| Zuordnung eines eingelösten Lizenzcodes zu Ihrem Nutzerkonto | Bis zur Kontolöschung; danach bleibt nur festgehalten, dass und wann der Code eingelöst wurde |
+| Zuordnung eines eingelösten Lizenzcodes zu Ihrem Nutzerkonto | Bis zur Kontolöschung, abgesehen von den Serverprotokollen (Ziffer 3.5); danach bleibt nur festgehalten, dass und wann der Code eingelöst wurde |
 | Zahl fehlgeschlagener Einlöseversuche | Bis zur Kontolöschung |
 | Kaufbelege aus In-App-Käufen (Transaktionsnummern, Produkt, Kaufzeitpunkt, Umgebung, Land des App-Store-Kontos, gewährte Laufzeit, Eingangs- und Widerrufszeitpunkt) | In der Regel 10 Jahre ab Ende des Kalenderjahres des Kaufs (§ 147 AO) — auch über eine Kontolöschung hinaus |
 | Zuordnung eines In-App-Kaufs zu Ihrem Nutzerkonto | Bis zur Kontolöschung, abgesehen von den Serverprotokollen (Ziffer 3.5); danach bleibt nur festgehalten, dass und wann die Zuordnung entfernt wurde |
