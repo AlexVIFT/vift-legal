@@ -1,7 +1,7 @@
 # Datenschutzerklärung
 
 **VIFT Intervals**
-Stand: Oktober 2026 · Version 1.0
+Stand: Dezember 2026 · Version 1.1
 
 ---
 
@@ -55,6 +55,8 @@ Der Benutzername muss innerhalb der App eindeutig sein. Wir speichern ihn deshal
 
 Mit dem Anlegen des Kontos entsteht ein Nutzerdatensatz, der neben diesen Angaben Ihre Rolle, Ihre Teamzugehörigkeit, den Stand Ihrer Einwilligungen und den Zeitpunkt der Kontoerstellung enthält. Bei jeder Anmeldung speichern wir zusätzlich die Kennung und den Zeitpunkt der letzten Anmeldung, um Ihr Konto vor der gleichzeitigen Nutzung auf mehreren Geräten zu schützen.
 
+Bei Trainern speichern wir im Nutzerdatensatz zusätzlich, dass und wann der Vertrag zur Auftragsverarbeitung bestätigt wurde und in welcher Fassung, sowie die Bestätigung, volljährig zu sein, mit ihrem Zeitpunkt. Die erste Angabe dient als Nachweis des Vertragsschlusses, die zweite belegt die Altersvoraussetzung des Trainerkontos. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, für den Nachweis des Vertrags zur Auftragsverarbeitung zusätzlich Art. 6 Abs. 1 lit. c in Verbindung mit Art. 28 DSGVO. Beide Angaben speichern wir bis zur Kontolöschung; Speicherort und Empfänger entsprechen Ziffer 3.2.
+
 **Zweck:** Erstellung und Verwaltung des Nutzerkontos, Authentifizierung beim Login.
 
 **Rechtsgrundlage:** Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung).
@@ -90,7 +92,9 @@ Wir verarbeiten die folgenden Daten:
 - subjektives Belastungsempfinden (RPE) je Wiederholung und je Session
 - Ermüdungs-, Streuungs- und Miss-Kennzahlen
 - Saisonphase
-- Trainingszuweisungen samt Antworten
+- Trainingszuweisungen samt Ihren Antworten: der Stand Ihrer Antwort (zum Beispiel angenommen, abgelehnt oder erledigt) mit Zeitpunkt; bei einer Ablehnung ein Grund (Verletzung, Krankheit, Belastungssteuerung oder Sonstiges; vorausgewählt ist „Sonstiges") und ein freiwilliger Freitext
+
+Die Gründe „Verletzung" und „Krankheit" sind Angaben zur Gesundheit im Sinne von Art. 9 DSGVO. Sie müssen keinen dieser Gründe wählen; auch der Freitext ist freiwillig.
 
 **Einsatzzeiten**
 
@@ -118,8 +122,9 @@ Für den Trainer sichtbar sind:
 - **Trainingsdaten aus Team-Sessions:** die einzelnen Trainingseinheiten mit Wiederholungen, Zeiten und Zielzeiten, dem subjektiven Belastungsempfinden (RPE) sowie den Ermüdungs-, Streuungs- und Miss-Kennzahlen — und die daraus in der App berechneten Auswertungen und Trendverläufe.
 - **Angaben aus der Teammitgliedschaft:** Anzeigename, E-Mail-Adresse, Rolle im Team, Beitrittsdatum, die Angabe, ob der Athlet unter 16 Jahre alt ist, sowie der Stand der Kennzeichen zur Eltern- und Datenfreigabe.
 - **Profilangaben, die der Athlet für sein Team hinterlegt:** Spielposition, Gewicht und Körpergröße.
+- **Antworten auf Trainingszuweisungen:** die Antworten der Athleten seines Teams auf die Zuweisungen in diesem Team, einschließlich des Ablehnungsgrunds und des Freitexts (Ziffer 3.2).
 
-Diese Angaben liegen in einem eigenen, teambezogenen Datensatz, den der Athlet mit seinen Profilangaben selbst befüllt. **Auf das Nutzerkonto des Athleten und auf sein Athletenprofil hat der Trainer keinen Zugriff**; Geburtsdatum, Zugangs- und Abonnementdaten sind für ihn technisch nicht lesbar.
+Diese Angaben liegen in einem eigenen, teambezogenen Datensatz, den der Athlet mit seinen Profilangaben selbst befüllt. **Auf das Nutzerkonto des Athleten und auf sein Athletenprofil hat der Trainer keinen Zugriff**; Geburtsdatum und Zugangsdaten sind für ihn technisch nicht lesbar.
 
 Der Trainer kann zu einem Athleten seines Teams einen Bericht als PDF-Datei erzeugen. Der Bericht enthält den Anzeigenamen, die Spielposition, den Teamnamen und, sofern ein Geburtsdatum vorliegt, das Alter sowie eine Übersicht der letzten Trainingseinheiten mit VIFT-Werten, Miss- und Ermüdungskennzahlen sowie dem subjektiven Belastungsempfinden (RPE). Die Datei wird auf dem Gerät des Trainers erzeugt und von ihm über die Freigabefunktion seines Betriebssystems weitergegeben. Ab diesem Zeitpunkt liegt die Verwendung außerhalb unseres Einflussbereichs; der Trainer ist verpflichtet, den Bericht ausschließlich für die Trainingssteuerung seines Teams zu verwenden und ihn nicht an Unbefugte weiterzugeben.
 
@@ -127,41 +132,76 @@ Der Trainer kann zu einem Athleten seines Teams einen Bericht als PDF-Datei erze
 
 Es gibt keine separat widerrufbare Trainerfreigabe. Der Widerruf erfolgt, indem der Athlet das Team verlässt. Mit dem Austritt werden die teambezogenen Mitglieds- und Profilangaben des Athleten gelöscht; der Trainer sieht den Athleten nicht mehr in seiner Teamübersicht und erhält keine weiteren Trainingsdaten von ihm. Trainingseinheiten, die der Athlet vor dem Austritt in diesem Team absolviert hat, bleiben dem Team zugeordnet gespeichert und für den Trainer dieses Teams abrufbar. Wünschen Sie darüber hinaus die Löschung dieser Daten, wenden Sie sich an die in Ziffer 14 genannte Adresse.
 
-### 3.4 Zahlungsabwicklung und Lizenzcodes (Stripe)
+### 3.4 Käufe, Zugangscodes und In-App-Kauf
 
-Für kostenpflichtige Abonnements (Athleten-Abonnement sowie Teamlizenzen) werden Zahlungsdaten verarbeitet. Sämtliche Zahlungen werden ausschließlich über den Zahlungsdienstleister **Stripe** abgewickelt. Es findet keine Zahlungsabwicklung über In-App-Käufe des Apple App Store oder des Google Play Store statt.
+Kostenpflichtige Zugänge werden entweder außerhalb der App gekauft und über einen Zugangscode freigeschaltet (Zugänge für Athleten und Teamlizenzen) oder in der iOS-App als In-App-Kauf bei Apple erworben. Abonnements mit automatischer Verlängerung bieten wir nicht mehr an.
 
-Anbieter ist **Stripe Payments Europe, Ltd.**, 1 Grand Canal Street Lower, Grand Canal Dock, Dublin, D02 H210, Irland.
+#### Kauf außerhalb der App (Stripe)
 
-Verarbeitete Daten: Kreditkartendaten, Rechnungsadresse, Zahlungshistorie, Rechnungen. Eine gesonderte Umsatzsteuer wird nicht ausgewiesen (Kleinunternehmerregelung gemäß § 19 UStG).
+Zugangscodes und Teamlizenzen werden außerhalb der App bezahlt. Die Zahlung wickelt der Zahlungsdienstleister **Stripe** auf einer von Stripe bereitgestellten Bezahlseite ab; Ihre Zahlungsdaten geben Sie dort ein, nicht bei uns.
+
+Anbieter ist **Stripe Payments Europe, Ltd.**, 1 Grand Canal Street Lower, Grand Canal Dock, Dublin, D02 H210, Irland. Stripe wird dabei je nach Tätigkeit in unserem Auftrag (Auftragsverarbeiter) oder als eigener Verantwortlicher tätig.
+
+Als Zahlarten stehen Karte, Apple Pay, Bancontact, EPS, Klarna, Link und Amazon Pay zur Verfügung. Wählen Sie Klarna oder Amazon Pay, verarbeitet zusätzlich dieser Anbieter Ihre Daten; insoweit gelten dessen Datenschutzhinweise.
+
+Wir erhalten und speichern zu einem solchen Kauf: die E-Mail-Adresse des Käufers, die Referenz des Zahlungsvorgangs bei Stripe (Bezahlsitzung oder Rechnung), eine Bestellreferenz, das gebuchte Produkt und die Menge, den Status der Bestellung sowie die Zeitpunkte der Ausgabe und des Versands der Codes. Karten- oder Kontodaten, eine Anschrift und den gezahlten Betrag speichern wir bei Käufen über die Bezahlseite in unserem eigenen Datenbestand nicht. Die Angaben zur Zahlung selbst (zum Beispiel Zahlart und Betrag) führt Stripe; als Händler können wir sie in unserem Stripe-Konto einsehen. Eine gesonderte Umsatzsteuer wird nicht ausgewiesen (Kleinunternehmerregelung gemäß § 19 UStG).
 
 Stripe verarbeitet Zahlungsdaten teilweise auf Servern in den USA. Die Übermittlung erfolgt auf Grundlage von Standardvertragsklauseln gemäß Art. 46 Abs. 2 lit. c DSGVO. Weitere Informationen: https://stripe.com/de/privacy
 
-**Zweck:** Abonnementverwaltung, Zahlungsabwicklung, Rechnungsstellung, Einhaltung steuerrechtlicher Verpflichtungen.
+**Zweck:** Zahlungsabwicklung, Rechnungsstellung, Einhaltung steuerrechtlicher Verpflichtungen.
 
 **Rechtsgrundlage:** Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung), Art. 6 Abs. 1 lit. c DSGVO (rechtliche Verpflichtung zur Aufbewahrung von Buchungsbelegen gem. § 147 AO und § 257 HGB).
 
-**Speicherung und Aufbewahrung.** Die Angaben zu Ihren Zahlungsvorgängen — Bestell- und Zahlungsreferenz, gebuchte Leistung, Laufzeit, Betrag und Zeitpunkt — werden von uns gespeichert und nicht allein bei Stripe geführt. Wir sind gesetzlich verpflichtet, diese Angaben aufzubewahren; wir bewahren sie deshalb für die vorgeschriebene Dauer von zehn Jahren auf. Diese Aufbewahrung endet nicht mit der Löschung Ihres Nutzerkontos. Näheres regelt Ziffer 9.
+**Speicherung und Aufbewahrung.** Die Angaben zu Ihren Zahlungsvorgängen — Bestell- und Zahlungsreferenz, gebuchte Leistung, Laufzeit und Zeitpunkt — werden von uns gespeichert und nicht allein bei Stripe geführt. Wir sind gesetzlich verpflichtet, diese Angaben aufzubewahren; wir bewahren sie deshalb für die vorgeschriebene Dauer von zehn Jahren auf. Diese Aufbewahrung endet nicht mit der Löschung Ihres Nutzerkontos. Näheres regelt Ziffer 9.
 
 #### Prepaid-Lizenzcodes
 
-Neben dem Abonnement kann der Zugang über einen **Prepaid-Lizenzcode** freigeschaltet werden. Käufer eines solchen Codes ist eine erwachsene Person oder ein Verein; die Einlösung in der App erfolgt durch die Person, die den Zugang nutzt.
+Der außerhalb der App gekaufte Zugang wird über einen **Prepaid-Lizenzcode** freigeschaltet. Käufer eines solchen Codes ist eine erwachsene Person oder ein Verein; die Einlösung in der App erfolgt durch die Person, die den Zugang nutzt.
 
 Zu einem Code speichern wir den Leistungsumfang (Produkt, Sportart, Rolle, Laufzeit und, bei Teamlizenzen, die Zahl der Teams), die E-Mail-Adresse des Käufers, die Bestell- und Zahlungsreferenz, den Zeitpunkt der Ausgabe, das Ende des Einlösefensters und den Status des Codes. Bei der Einlösung kommen der Zeitpunkt der Einlösung und die Kennung des einlösenden Nutzerkontos hinzu. Zur Begrenzung von Fehlversuchen speichern wir außerdem zu Ihrem Konto die Zahl fehlgeschlagener Einlöseversuche; diese Angabe löschen wir mit Ihrem Nutzerkonto.
 
-Kaufen Sie einen Lizenzcode, speichern wir die Angaben zum Kauf (Produkt, Laufzeit, Ihre E-Mail-Adresse, Bestell- und Zahlungsreferenz sowie Ausgabe- und Einlösezeitpunkt) aufgrund der steuerrechtlichen Aufbewahrungspflicht nach § 147 AO in der Regel zehn Jahre ab Ende des Kalenderjahres, in dem die Einlösefrist des Codes endet (Art. 6 Abs. 1 lit. c DSGVO); in dieser Zeit nutzen wir sie ausschließlich zu diesem Zweck, und auch eine Löschung Ihres Nutzerkontos beendet diese Aufbewahrung nicht. Die Datenschutz-Grundverordnung gilt für diese Daten weiterhin: Nach Art. 17 Abs. 3 lit. b DSGVO entfällt lediglich unsere Pflicht, sie vor Fristablauf zu löschen – Ihre Rechte auf Auskunft, Berichtigung und Einschränkung der Verarbeitung (Art. 15, 16 und 18 DSGVO) bleiben bestehen. Wird ein Code über ein Nutzerkonto eingelöst, speichern wir die Zuordnung zu diesem Konto nur, solange es besteht; mit der Kontolöschung entfernen wir sie, danach ist nur noch festgehalten, dass und wann der Code eingelöst wurde.
+Kaufen Sie einen Lizenzcode, speichern wir die Angaben zum Kauf (Produkt, Laufzeit, Ihre E-Mail-Adresse, Bestell- und Zahlungsreferenz sowie Ausgabe- und Einlösezeitpunkt) aufgrund der steuerrechtlichen Aufbewahrungspflicht nach § 147 AO in der Regel zehn Jahre ab Ende des Kalenderjahres, in dem die Einlösefrist des Codes endet (Art. 6 Abs. 1 lit. c DSGVO); in dieser Zeit nutzen wir sie ausschließlich zu diesem Zweck, und auch eine Löschung Ihres Nutzerkontos beendet diese Aufbewahrung nicht. Die Datenschutz-Grundverordnung gilt für diese Daten weiterhin: Nach Art. 17 Abs. 3 lit. b DSGVO entfällt lediglich unsere Pflicht, sie vor Fristablauf zu löschen – Ihre Rechte auf Auskunft, Berichtigung und Einschränkung der Verarbeitung (Art. 15, 16 und 18 DSGVO) bleiben bestehen. Wird ein Code über ein Nutzerkonto eingelöst, speichern wir die Zuordnung zu diesem Konto nur, solange es besteht; mit der Kontolöschung entfernen wir sie, abgesehen von den Serverprotokollen (Ziffer 3.5); danach ist nur noch festgehalten, dass und wann der Code eingelöst wurde.
+
+Die gekauften Codes senden wir per E-Mail an die Adresse des Käufers. Für den Versand nutzen wir Gmail, einen E-Mail-Dienst der Google Ireland Limited; dabei werden die E-Mail-Adresse des Käufers und der Inhalt der Nachricht einschließlich der Codes an Google übermittelt (Ziffern 7 und 8).
 
 **Zweck:** Ausgabe, Einlösung und Sperrung von Lizenzcodes, Missbrauchsvermeidung, Rechnungsstellung und Einhaltung steuerrechtlicher Verpflichtungen.
 
 **Rechtsgrundlage:** Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung), Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Begrenzung missbräuchlicher Einlöseversuche) sowie Art. 6 Abs. 1 lit. c DSGVO (Aufbewahrung nach § 147 AO).
+
+#### In-App-Kauf über Apple (iOS)
+
+In der iOS-App können Athleten ab 18 Jahren den Zugang als In-App-Kauf erwerben. Verkäufer und Zahlungsabwickler ist Apple (Apple Distribution International Ltd.). Für Ihren Apple-Account, die Zahlung und eine Erstattung ist Apple eigener Verantwortlicher; insoweit gelten die Datenschutzhinweise von Apple.
+
+**An Apple** übermittelt die App beim Kauf eine Kennung, die aus der Kennung Ihres Nutzerkontos abgeleitet ist. Sie dient dazu, den Kauf Ihrem Nutzerkonto zuzuordnen.
+
+**Von Apple** erhält die App eine von Apple signierte Kaufbestätigung und legt sie unserem Server vor. Der Server prüft die Signatur, die Zuordnung zu Ihrem Nutzerkonto und, ob die Transaktion bereits verwendet wurde. Die Kaufbestätigung kann weitere Angaben von Apple enthalten; wir werten nur die im Folgenden genannten aus und speichern die Kaufbestätigung selbst nicht.
+
+Wir speichern zu jedem Kauf einen Kaufbeleg mit Transaktionsnummer, ursprünglicher Transaktionsnummer, Produkt, Kaufzeitpunkt, Umgebung (regulärer Kauf oder Testkauf), dem Land des App-Store-Kontos, der gewährten Laufzeit, dem Zeitpunkt des Eingangs bei uns, gegebenenfalls dem Zeitpunkt eines Widerrufs sowie der Zuordnung zu Ihrem Nutzerkonto. An Ihrem Nutzerkonto speichern wir die Laufzeit des Zugangs, seine Herkunft aus einem In-App-Kauf und die Transaktionsnummer. Angaben zu Ihrem Zahlungsmittel und Ihre Apple-ID speichern wir nicht.
+
+Die App legt Käufe, die noch nicht abgeschlossen sind, unserem Server auch im Hintergrund vor, sobald Sie in der iOS-App angemeldet sind — unabhängig von Ihrer Rolle und Ihrem Alter.
+
+Erstattet oder widerruft Apple einen Kauf, teilt Apple uns dies mit. Wir nehmen den Zugang an Ihrem Nutzerkonto zurück — auch einen, der sich daran angeschlossen hat — und vermerken den Zeitpunkt am Kaufbeleg. Erreicht uns die Mitteilung, bevor der Kauf einem Nutzerkonto zugeordnet wurde, speichern wir den Kaufbeleg ohne Kontobezug.
+
+Unser Server protokolliert je Vorgang die Transaktionsnummer, die Umgebung, das Produkt, die Kennung Ihres Nutzerkontos und das Ergebnis; die Kaufbestätigung selbst wird nicht protokolliert. Für diese Protokolle gilt Ziffer 3.5.
+
+**Zweck:** Freischaltung des gekauften Zugangs, Schutz vor der mehrfachen Verwendung einer Transaktion, Rücknahme des Zugangs bei Erstattung oder Widerruf, Einhaltung steuerrechtlicher Verpflichtungen.
+
+**Rechtsgrundlage:** Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung); für die Aufbewahrung Art. 6 Abs. 1 lit. c DSGVO in Verbindung mit § 147 AO; für die Protokollierung Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und fehlerfreien Betrieb).
+
+**Empfänger:** Apple für die beim Kauf übermittelte Kennung; Google Ireland Limited für die Speicherung auf unseren Servern (Ziffern 3.2 und 3.5).
+
+**Speicherdauer:** Den Kaufbeleg bewahren wir in der Regel zehn Jahre ab Ende des Kalenderjahres auf, in dem der Kauf stattfand — auch über eine Löschung Ihres Nutzerkontos hinaus. Die Zuordnung zu Ihrem Nutzerkonto entfernen wir mit der Kontolöschung, abgesehen von den Serverprotokollen (Ziffer 3.5); danach ist nur noch festgehalten, dass und wann sie entfernt wurde. Dasselbe gilt für Testkäufe, etwa aus der App-Prüfung durch Apple oder aus TestFlight.
+
+**Drittland:** Was Apple in eigener Verantwortung verarbeitet und wohin Apple Daten übermittelt, ergibt sich aus den Datenschutzhinweisen von Apple. Für unsere eigene Speicherung gilt Ziffer 8.
 
 ### 3.5 Serververarbeitungen (Firebase Cloud Functions)
 
 Für Verarbeitungen, die nicht auf Ihrem Gerät stattfinden können, nutzen wir **Firebase Cloud Functions** von Google Ireland Limited. Darüber laufen:
 
 - die Verwaltung von Teams (Anlegen, Beitritt über einen Einladungscode, Entfernen von Mitgliedern),
-- die Abwicklung und Verwaltung von Abonnements und Teamlizenzen einschließlich der Verarbeitung von Rückmeldungen unseres Zahlungsdienstleisters,
+- die Abwicklung von Käufen und Teamlizenzen einschließlich der Verarbeitung von Rückmeldungen unseres Zahlungsdienstleisters,
 - die Ausgabe, Einlösung und Sperrung von Prepaid-Lizenzcodes,
+- die Prüfung von In-App-Käufen und die Verarbeitung der Mitteilungen des App Store (Ziffer 3.4),
 - das Einholen und Bestätigen der Einwilligung Erziehungsberechtigter einschließlich des E-Mail-Versands,
 - das Versenden von Trainingszuweisungen des Trainers samt zugehöriger Benachrichtigung,
 - die Löschung Ihres Kontos und die dabei erzeugte Anonymisierung nach Ziffer 3.7,
@@ -170,6 +210,10 @@ Für Verarbeitungen, die nicht auf Ihrem Gerät stattfinden können, nutzen wir 
 Die Berechnung Ihrer Leistungswerte findet nicht auf unseren Servern, sondern auf Ihrem Gerät statt.
 
 **Rechtsgrundlage:** Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung); für die Einwilligung Erziehungsberechtigter zusätzlich Art. 8 DSGVO.
+
+**Fehlversuche beim Team-Beitritt.** Um das Durchprobieren von Einladungscodes zu verhindern, speichern wir zu Ihrem Nutzerkonto die Zahl der Fehlversuche mit einem Einladungscode und den Zeitpunkt des letzten Fehlversuchs. Nach fünf Fehlversuchen ist die Eingabe gesperrt, solange der letzte Fehlversuch weniger als zehn Minuten zurückliegt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am Schutz vor Missbrauch). Wir löschen diese Angaben nach einem erfolgreichen Beitritt, spätestens mit Ihrem Nutzerkonto.
+
+**Serverprotokolle.** Unsere Serverfunktionen protokollieren ihre Vorgänge, damit wir Fehler finden und Missbrauch erkennen können. Protokolliert werden Art, Umfang und Ergebnis des Vorgangs. Dabei können außerdem erfasst werden: die Kennung Ihres Nutzerkontos; Kennungen von Teams und Organisationen und beim Anlegen eines Teams dessen Einladungscode; bei der Ausgabe gekaufter Codes die E-Mail-Adresse des Käufers; beim Versand der Bestätigungsmail an Erziehungsberechtigte deren E-Mail-Adresse; bei einer Änderung des Anzeigenamens eines Trainers der bisherige und der neue Anzeigename; ein Code, wenn er eingelöst oder widerrufen wird oder wenn ihn die automatische Löschung nach Ablauf der Aufbewahrungsfrist überspringt; Angaben zum Zugang (Stufe oder Status, Herkunft, Laufzeit und Beginn); zu Käufen und Zahlungen über Stripe die Referenzen des Vorgangs und das Produkt; zu In-App-Käufen die in Ziffer 3.4 genannten Angaben sowie Art und Kennung der Mitteilungen des App Store; bei einer über die App begonnenen Bestellung einer Teamlizenz — ein Weg, den wir derzeit nicht anbieten — deren Umfang, der Betrag und der Zahlungsstand; beim Entfernen eines ungültigen Push-Tokens die Geräte-ID; bei einer abgelehnten Kontolöschung der Zeitpunkt der letzten Anmeldung; bei einer manuellen Freischaltung durch uns ein interner Vermerk. Auch Fehlermeldungen können solche Angaben enthalten. Empfänger ist Google Ireland Limited; die Protokolle werden für die Dauer der Protokollaufbewahrung unseres Cloud-Anbieters gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und fehlerfreien Betrieb).
 
 ### 3.6 Lokale Speicherung auf dem Gerät
 
@@ -255,7 +299,7 @@ Für Nutzer unter 16 Jahren ist die Einwilligung eines Erziehungsberechtigten er
 
 **Weg 2 — Bestätigung durch den Trainer.** Liegt dem Trainer eine schriftliche Einwilligung der Erziehungsberechtigten vor, kann er dies in der App bestätigen. Wir speichern in diesem Fall, dass eine Bestätigung vorliegt, den Zeitpunkt und die Kennung des bestätigenden Trainers. Diese Angaben sind für die Trainer aller Teams sichtbar, denen der Athlet angehört. Das schriftliche Original verbleibt beim Trainer; wir erhalten es nicht. Auch hier findet keine Identitätsprüfung durch uns statt.
 
-**Zahlungsfreigabe bei Minderjährigen.** Schließt ein minderjähriger Nutzer ein kostenpflichtiges Abonnement ab, benötigt er dafür die Zustimmung seiner gesetzlichen Vertreter (§§ 106–108 BGB). Für den Nachweis speichern wir den Namen und die E-Mail-Adresse des zustimmenden Erziehungsberechtigten sowie die Angabe, dass die Zustimmung erklärt wurde. Diese Angaben verwenden wir ausschließlich als Nachweis der Wirksamkeit des Vertrags und löschen sie mit dem Nutzerkonto, soweit keine gesetzliche Aufbewahrungspflicht nach Ziffer 9 entgegensteht.
+**Zahlungsfreigabe bei Minderjährigen.** Schließt ein minderjähriger Nutzer einen kostenpflichtigen Vertrag ab, benötigt er dafür die Zustimmung seiner gesetzlichen Vertreter (§§ 106–108 BGB). Für den Nachweis speichern wir den Namen und die E-Mail-Adresse des zustimmenden Erziehungsberechtigten sowie die Angabe, dass die Zustimmung erklärt wurde. Diese Angaben verwenden wir ausschließlich als Nachweis der Wirksamkeit des Vertrags und löschen sie mit dem Nutzerkonto, soweit keine gesetzliche Aufbewahrungspflicht nach Ziffer 9 entgegensteht.
 
 **Rechtsgrundlage:** für die Einwilligung nach Weg 1 und Weg 2 Art. 6 Abs. 1 lit. a in Verbindung mit Art. 8 DSGVO; für die Zahlungsfreigabe Art. 6 Abs. 1 lit. c in Verbindung mit Art. 6 Abs. 1 lit. b DSGVO.
 
@@ -296,8 +340,9 @@ Personenbezogene Daten werden nur in folgenden Fällen an Dritte weitergegeben:
 | Google Ireland Limited | Firebase Crashlytics (Fehlerdiagnose) | EU / USA | Standardvertragsklauseln |
 | Google Ireland Limited | Firebase App Check / Play Integrity / App Attest (Missbrauchsabwehr) | EU / USA | Standardvertragsklauseln |
 | Google Ireland Limited (Gmail) | Versand unserer E-Mails: Bestätigungsmail an Erziehungsberechtigte, Zustellung gekaufter Lizenzcodes an den Käufer | EU / USA | Standardvertragsklauseln |
-| GitHub, Inc. (GitHub Pages) | Bereitstellung der im Web abrufbaren Rechtstexte (Impressum, AGB, Widerrufsbelehrung, Datenschutzerklärung, Kontolöschung) | USA | Standardvertragsklauseln |
-| Stripe | Zahlungsabwicklung | EU / USA | Standardvertragsklauseln |
+| GitHub, Inc. (GitHub Pages) | Bereitstellung der im Web abrufbaren Rechtstexte (Impressum, AGB, Widerrufsbelehrung, Datenschutzerklärung, Kontolöschung, Kündigung) | USA | Standardvertragsklauseln |
+| Stripe | Zahlungsabwicklung bei Käufen außerhalb der App | EU / USA | Standardvertragsklauseln |
+| Apple Distribution International Ltd. | In-App-Kauf in der iOS-App: Verkauf, Zahlungsabwicklung und Erstattung; erhält beim Kauf eine aus der Kennung Ihres Nutzerkontos abgeleitete Kennung (Ziffer 3.4) | nach den Datenschutzhinweisen von Apple | Eigener Verantwortlicher; Vertrag zwischen Ihnen und Apple |
 | Trainer / Coaches | Trainings- und Leistungsdaten der eigenen Teammitglieder | DE / EU | Vertragserfüllung (Teammitgliedschaft) |
 | Empfänger eines vom Trainer weitergegebenen PDF-Berichts (Ziffer 3.3) | vom Trainer bestimmt; die Weitergabe erfolgt durch ihn und liegt außerhalb unseres Einflussbereichs | vom Trainer bestimmt | Vertragserfüllung (Teammitgliedschaft); Zweckbindung nach Ziffer 3.3 |
 
@@ -311,6 +356,8 @@ Einige der von uns eingesetzten Dienstleister haben ihren Sitz in den USA oder v
 
 Die Übermittlung erfolgt auf Grundlage geeigneter Garantien gemäß Art. 46 DSGVO, insbesondere auf Basis von **EU-Standardvertragsklauseln (SCC)**. Zusätzlich sind einige dieser Anbieter unter dem **EU-U.S. Data Privacy Framework** zertifiziert.
 
+Beim In-App-Kauf (Ziffer 3.4) verarbeitet Apple Daten in eigener Verantwortung; maßgeblich sind insoweit die Datenschutzhinweise von Apple.
+
 ---
 
 ## 9. Speicherdauer
@@ -322,12 +369,18 @@ Die Übermittlung erfolgt auf Grundlage geeigneter Garantien gemäß Art. 46 DSG
 | Team- und Trainingsdaten | Unbegrenzt. Weder der Ablauf einer Trainerlizenz noch die Löschung des Trainerkontos führt zu einer automatischen Löschung des Teams — damit eine Reaktivierung möglich bleibt und die übrigen Teammitglieder ihre Daten behalten. Gelöscht wird jeweils nur die Mitgliedschaft des Nutzers, der sein Konto löscht. |
 | Push-Token | Bis zum Widerruf der Benachrichtigung oder zur Kontolöschung |
 | Crash-Berichte | Gemäß der Aufbewahrungsfrist von Firebase Crashlytics |
-| Token für die Elterneinwilligung | 7 Tage |
+| Token für die Elterneinwilligung | Bis zur Löschung des Kontos |
 | Nachweis der Elterneinwilligung sowie Name und E-Mail-Adresse eines Erziehungsberechtigten (Ziffer 5) | Bis zur Kontolöschung, soweit keine gesetzliche Aufbewahrungspflicht entgegensteht |
 | Zahlungs- und Rechnungsdaten | 10 Jahre (§ 147 AO, § 257 HGB) — auch über eine Kontolöschung hinaus |
 | Lizenzcode- und Bestelldaten (Leistungsumfang, Käufer-E-Mail, Bestell- und Zahlungsreferenz, Ausgabezeitpunkt, Ende des Einlösefensters, Status, Einlösezeitpunkt) | In der Regel 10 Jahre ab Ende des Kalenderjahres, in dem das Einlösefenster endet (§ 147 AO) — auch über eine Kontolöschung hinaus |
-| Zuordnung eines eingelösten Lizenzcodes zu Ihrem Nutzerkonto | Bis zur Kontolöschung; danach bleibt nur festgehalten, dass und wann der Code eingelöst wurde |
+| Zuordnung eines eingelösten Lizenzcodes zu Ihrem Nutzerkonto | Bis zur Kontolöschung, abgesehen von den Serverprotokollen (Ziffer 3.5); danach bleibt nur festgehalten, dass und wann der Code eingelöst wurde |
 | Zahl fehlgeschlagener Einlöseversuche | Bis zur Kontolöschung |
+| Kaufbelege aus In-App-Käufen (Transaktionsnummern, Produkt, Kaufzeitpunkt, Umgebung, Land des App-Store-Kontos, gewährte Laufzeit, Eingangs- und Widerrufszeitpunkt) | In der Regel 10 Jahre ab Ende des Kalenderjahres des Kaufs (§ 147 AO) — auch über eine Kontolöschung hinaus |
+| Zuordnung eines In-App-Kaufs zu Ihrem Nutzerkonto | Bis zur Kontolöschung, abgesehen von den Serverprotokollen (Ziffer 3.5); danach bleibt nur festgehalten, dass und wann die Zuordnung entfernt wurde |
+| Fehlversuche beim Team-Beitritt (Zahl und Zeitpunkt des letzten Fehlversuchs) | Bis zum erfolgreichen Beitritt, spätestens bis zur Kontolöschung |
+| Bestätigungen des Trainers (Vertrag zur Auftragsverarbeitung, Volljährigkeit) | Bis zur Kontolöschung |
+| Serverprotokolle (Ziffer 3.5) | Für die Dauer der Protokollaufbewahrung unseres Cloud-Anbieters |
+| Antworten auf Trainingszuweisungen (Ziffer 3.2) | Bleiben dem Team zugeordnet gespeichert — auch nach dem Austritt aus dem Team und nach der Kontolöschung. Wünschen Sie die Löschung, wenden Sie sich an die in Ziffer 14 genannte Adresse. |
 | Lokale Gerätedaten (Einstellungen, Athletenprofil, Trainingshistorie, lokale Datenbank, ggf. Zugangsdaten) | Bis zur App-Deinstallation oder Datenlöschung auf dem Gerät |
 | Anonymisierte Wissenschaftsdaten | Unbegrenzt (da kein Personenbezug mehr vorhanden) |
 
@@ -337,7 +390,7 @@ Mit der Kontolöschung löschen wir Ihre personenbezogenen Daten auf unseren Ser
 
 Die Datenschutz-Grundverordnung gilt für diese Daten unverändert weiter. Nach **Art. 17 Abs. 3 lit. b DSGVO** entfällt lediglich unsere **Pflicht zur Löschung**, soweit die Verarbeitung zur Erfüllung einer rechtlichen Verpflichtung erforderlich ist. Ihre übrigen Rechte bleiben davon unberührt: Sie können weiterhin Auskunft (Art. 15 DSGVO) und Berichtigung (Art. 16 DSGVO) verlangen und die Einschränkung der Verarbeitung (Art. 18 DSGVO) geltend machen.
 
-Betroffen sind Zahlungs- und Rechnungsdaten aus Abonnements sowie die Daten zu Prepaid-Lizenzcodes. Die Zuordnung eines eingelösten Codes zu Ihrem Nutzerkonto gehört nicht dazu: Sie entfernen wir mit der Kontolöschung und halten nur noch fest, dass und wann der Code eingelöst wurde.
+Betroffen sind Zahlungs- und Rechnungsdaten aus Käufen außerhalb der App (einschließlich früherer Abonnements), die Kaufbelege aus In-App-Käufen im App Store sowie die Daten zu Prepaid-Lizenzcodes. Die Zuordnung eines eingelösten Codes oder eines In-App-Kaufs zu Ihrem Nutzerkonto gehört nicht dazu: Sie entfernen wir mit der Kontolöschung, abgesehen von den Serverprotokollen (Ziffer 3.5), und halten nur noch fest, dass und wann der Code eingelöst beziehungsweise die Zuordnung entfernt wurde.
 
 Diese Daten verarbeiten wir ausschließlich für den genannten Aufbewahrungszweck. Ein Zugriff aus der App heraus besteht nicht. Nach Ablauf der Aufbewahrungsfrist besteht kein Aufbewahrungsgrund mehr; die Daten werden dann gelöscht.
 
@@ -354,7 +407,7 @@ Sie haben das Recht, eine Bestätigung darüber zu verlangen, ob wir personenbez
 Sie haben das Recht, unverzügliche Berichtigung unrichtiger oder unvollständiger personenbezogener Daten zu verlangen. Ihre Profildaten können Sie direkt in der App anpassen: als Athlet unter **Einstellungen → Profil bearbeiten**, als Trainer unter **Einstellungen → Trainingsprofil**.
 
 ### 10.3 Recht auf Löschung (Art. 17 DSGVO)
-Sie haben das Recht, die Löschung Ihrer personenbezogenen Daten zu verlangen. Die Kontolöschung können Sie direkt in der App unter **Einstellungen → Aktionen → Account löschen** vornehmen. Mit der Kontolöschung werden alle personenbezogenen Daten auf unseren Servern gelöscht, soweit keine gesetzliche Aufbewahrungspflicht entgegensteht. Die in Ziffer 3.6 genannten lokalen Daten verbleiben auf Ihrem Gerät; Sie entfernen sie, indem Sie die App deinstallieren oder ihre Daten in den Systemeinstellungen löschen.
+Sie haben das Recht, die Löschung Ihrer personenbezogenen Daten zu verlangen. Die Kontolöschung können Sie direkt in der App vornehmen: unter **Einstellungen → Aktionen → Account löschen** sowie über den Eintrag „Account löschen" auf den Bildschirmen, die die Nutzung der App sperren — bei der Einwilligung in die Datenverarbeitung, bei der Bestätigung des Vertrags zur Auftragsverarbeitung (Trainer), bei der Altersprüfung, beim Warten auf die Einwilligung der Erziehungsberechtigten, auf der Zugangsfläche ohne gültigen Zugang (Athlet und Trainer) und beim Hinweis auf einen geplanten Zugang. Mit der Kontolöschung werden alle personenbezogenen Daten auf unseren Servern gelöscht, soweit keine gesetzliche Aufbewahrungspflicht entgegensteht; welche Daten einem Team zugeordnet gespeichert bleiben, regelt Ziffer 9. Die in Ziffer 3.6 genannten lokalen Daten verbleiben auf Ihrem Gerät; Sie entfernen sie, indem Sie die App deinstallieren oder ihre Daten in den Systemeinstellungen löschen.
 
 ### 10.4 Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)
 Sie haben das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.
@@ -397,7 +450,7 @@ Wir setzen technische und organisatorische Sicherheitsmaßnahmen ein, um Ihre Da
 
 Die Kommunikation zwischen der App und unseren Servern erfolgt verschlüsselt (TLS/HTTPS). Passwörter werden serverseitig ausschließlich in gehashter Form gespeichert. Wenn Sie die Option „Anmeldedaten speichern" aktivieren, werden Ihre Zugangsdaten zusätzlich im verschlüsselten Schlüsselspeicher Ihres Betriebssystems abgelegt.
 
-Zum Schutz vor Missbrauch setzen wir zusätzlich Firebase App Check mit Play Integrity (Android) und App Attest (iOS) ein.
+Zum Schutz vor Missbrauch bindet die App zusätzlich Firebase App Check mit Play Integrity (Android) und App Attest (iOS) ein. Dabei bestätigt Ihr Gerät gegenüber Google, dass es sich um eine unveränderte Ausgabe unserer App handelt.
 
 ---
 
@@ -419,5 +472,5 @@ Telefon: +49 152 01982502
 
 ---
 
-*Stand: Oktober 2026 · Version 1.0*
+*Stand: Dezember 2026 · Version 1.1*
 *VIFT Intervals – Alexander Braun, Solingen*
