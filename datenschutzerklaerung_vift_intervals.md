@@ -124,7 +124,7 @@ Für den Trainer sichtbar sind:
 - **Profilangaben, die der Athlet für sein Team hinterlegt:** Spielposition, Gewicht und Körpergröße.
 - **Antworten auf Trainingszuweisungen:** die Antworten der Athleten seines Teams auf die Zuweisungen in diesem Team, einschließlich des Ablehnungsgrunds und des Freitexts (Ziffer 3.2).
 
-Diese Angaben liegen in einem eigenen, teambezogenen Datensatz, den der Athlet mit seinen Profilangaben selbst befüllt. **Auf das Nutzerkonto des Athleten und auf sein Athletenprofil hat der Trainer keinen Zugriff**; Geburtsdatum, Zugangs- und Abonnementdaten sind für ihn technisch nicht lesbar.
+Diese Angaben liegen in einem eigenen, teambezogenen Datensatz, den der Athlet mit seinen Profilangaben selbst befüllt. **Auf das Nutzerkonto des Athleten und auf sein Athletenprofil hat der Trainer keinen Zugriff**; Geburtsdatum und Zugangsdaten sind für ihn technisch nicht lesbar.
 
 Der Trainer kann zu einem Athleten seines Teams einen Bericht als PDF-Datei erzeugen. Der Bericht enthält den Anzeigenamen, die Spielposition, den Teamnamen und, sofern ein Geburtsdatum vorliegt, das Alter sowie eine Übersicht der letzten Trainingseinheiten mit VIFT-Werten, Miss- und Ermüdungskennzahlen sowie dem subjektiven Belastungsempfinden (RPE). Die Datei wird auf dem Gerät des Trainers erzeugt und von ihm über die Freigabefunktion seines Betriebssystems weitergegeben. Ab diesem Zeitpunkt liegt die Verwendung außerhalb unseres Einflussbereichs; der Trainer ist verpflichtet, den Bericht ausschließlich für die Trainingssteuerung seines Teams zu verwenden und ihn nicht an Unbefugte weiterzugeben.
 
@@ -144,7 +144,7 @@ Anbieter ist **Stripe Payments Europe, Ltd.**, 1 Grand Canal Street Lower, Grand
 
 Als Zahlarten stehen Karte, Apple Pay, Bancontact, EPS, Klarna, Link und Amazon Pay zur Verfügung. Wählen Sie Klarna oder Amazon Pay, verarbeitet zusätzlich dieser Anbieter Ihre Daten; insoweit gelten dessen Datenschutzhinweise.
 
-Wir erhalten und speichern zu einem solchen Kauf: die E-Mail-Adresse des Käufers, die Referenz des Zahlungsvorgangs bei Stripe (Bezahlsitzung oder Rechnung), eine Bestellreferenz, das gebuchte Produkt und die Menge, den Status der Bestellung sowie die Zeitpunkte der Ausgabe und des Versands der Codes. Karten- oder Kontodaten, eine Anschrift und den gezahlten Betrag speichern wir in unserem eigenen Datenbestand nicht. Die Angaben zur Zahlung selbst (zum Beispiel Zahlart und Betrag) führt Stripe; als Händler können wir sie in unserem Stripe-Konto einsehen. Eine gesonderte Umsatzsteuer wird nicht ausgewiesen (Kleinunternehmerregelung gemäß § 19 UStG).
+Wir erhalten und speichern zu einem solchen Kauf: die E-Mail-Adresse des Käufers, die Referenz des Zahlungsvorgangs bei Stripe (Bezahlsitzung oder Rechnung), eine Bestellreferenz, das gebuchte Produkt und die Menge, den Status der Bestellung sowie die Zeitpunkte der Ausgabe und des Versands der Codes. Karten- oder Kontodaten, eine Anschrift und den gezahlten Betrag speichern wir bei Käufen über die Bezahlseite in unserem eigenen Datenbestand nicht. Die Angaben zur Zahlung selbst (zum Beispiel Zahlart und Betrag) führt Stripe; als Händler können wir sie in unserem Stripe-Konto einsehen. Eine gesonderte Umsatzsteuer wird nicht ausgewiesen (Kleinunternehmerregelung gemäß § 19 UStG).
 
 Stripe verarbeitet Zahlungsdaten teilweise auf Servern in den USA. Die Übermittlung erfolgt auf Grundlage von Standardvertragsklauseln gemäß Art. 46 Abs. 2 lit. c DSGVO. Weitere Informationen: https://stripe.com/de/privacy
 
@@ -160,7 +160,7 @@ Der außerhalb der App gekaufte Zugang wird über einen **Prepaid-Lizenzcode** f
 
 Zu einem Code speichern wir den Leistungsumfang (Produkt, Sportart, Rolle, Laufzeit und, bei Teamlizenzen, die Zahl der Teams), die E-Mail-Adresse des Käufers, die Bestell- und Zahlungsreferenz, den Zeitpunkt der Ausgabe, das Ende des Einlösefensters und den Status des Codes. Bei der Einlösung kommen der Zeitpunkt der Einlösung und die Kennung des einlösenden Nutzerkontos hinzu. Zur Begrenzung von Fehlversuchen speichern wir außerdem zu Ihrem Konto die Zahl fehlgeschlagener Einlöseversuche; diese Angabe löschen wir mit Ihrem Nutzerkonto.
 
-Kaufen Sie einen Lizenzcode, speichern wir die Angaben zum Kauf (Produkt, Laufzeit, Ihre E-Mail-Adresse, Bestell- und Zahlungsreferenz sowie Ausgabe- und Einlösezeitpunkt) aufgrund der steuerrechtlichen Aufbewahrungspflicht nach § 147 AO in der Regel zehn Jahre ab Ende des Kalenderjahres, in dem die Einlösefrist des Codes endet (Art. 6 Abs. 1 lit. c DSGVO); in dieser Zeit nutzen wir sie ausschließlich zu diesem Zweck, und auch eine Löschung Ihres Nutzerkontos beendet diese Aufbewahrung nicht. Die Datenschutz-Grundverordnung gilt für diese Daten weiterhin: Nach Art. 17 Abs. 3 lit. b DSGVO entfällt lediglich unsere Pflicht, sie vor Fristablauf zu löschen – Ihre Rechte auf Auskunft, Berichtigung und Einschränkung der Verarbeitung (Art. 15, 16 und 18 DSGVO) bleiben bestehen. Wird ein Code über ein Nutzerkonto eingelöst, speichern wir die Zuordnung zu diesem Konto nur, solange es besteht; mit der Kontolöschung entfernen wir sie, danach ist nur noch festgehalten, dass und wann der Code eingelöst wurde.
+Kaufen Sie einen Lizenzcode, speichern wir die Angaben zum Kauf (Produkt, Laufzeit, Ihre E-Mail-Adresse, Bestell- und Zahlungsreferenz sowie Ausgabe- und Einlösezeitpunkt) aufgrund der steuerrechtlichen Aufbewahrungspflicht nach § 147 AO in der Regel zehn Jahre ab Ende des Kalenderjahres, in dem die Einlösefrist des Codes endet (Art. 6 Abs. 1 lit. c DSGVO); in dieser Zeit nutzen wir sie ausschließlich zu diesem Zweck, und auch eine Löschung Ihres Nutzerkontos beendet diese Aufbewahrung nicht. Die Datenschutz-Grundverordnung gilt für diese Daten weiterhin: Nach Art. 17 Abs. 3 lit. b DSGVO entfällt lediglich unsere Pflicht, sie vor Fristablauf zu löschen – Ihre Rechte auf Auskunft, Berichtigung und Einschränkung der Verarbeitung (Art. 15, 16 und 18 DSGVO) bleiben bestehen. Wird ein Code über ein Nutzerkonto eingelöst, speichern wir die Zuordnung zu diesem Konto nur, solange es besteht; mit der Kontolöschung entfernen wir sie, abgesehen von den Serverprotokollen (Ziffer 3.5); danach ist nur noch festgehalten, dass und wann der Code eingelöst wurde.
 
 Die gekauften Codes senden wir per E-Mail an die Adresse des Käufers. Für den Versand nutzen wir Gmail, einen E-Mail-Dienst der Google Ireland Limited; dabei werden die E-Mail-Adresse des Käufers und der Inhalt der Nachricht einschließlich der Codes an Google übermittelt (Ziffern 7 und 8).
 
@@ -180,7 +180,7 @@ Wir speichern zu jedem Kauf einen Kaufbeleg mit Transaktionsnummer, ursprünglic
 
 Die App legt Käufe, die noch nicht abgeschlossen sind, unserem Server auch im Hintergrund vor, sobald Sie in der iOS-App angemeldet sind — unabhängig von Ihrer Rolle und Ihrem Alter.
 
-Erstattet oder widerruft Apple einen Kauf, teilt Apple uns dies mit. Wir nehmen den daraus gewährten Zugang zurück und vermerken den Zeitpunkt am Kaufbeleg. Erreicht uns die Mitteilung, bevor der Kauf einem Nutzerkonto zugeordnet wurde, speichern wir den Kaufbeleg ohne Kontobezug.
+Erstattet oder widerruft Apple einen Kauf, teilt Apple uns dies mit. Wir nehmen den Zugang an Ihrem Nutzerkonto zurück — auch einen, der sich daran angeschlossen hat — und vermerken den Zeitpunkt am Kaufbeleg. Erreicht uns die Mitteilung, bevor der Kauf einem Nutzerkonto zugeordnet wurde, speichern wir den Kaufbeleg ohne Kontobezug.
 
 Unser Server protokolliert je Vorgang die Transaktionsnummer, die Umgebung, das Produkt, die Kennung Ihres Nutzerkontos und das Ergebnis; die Kaufbestätigung selbst wird nicht protokolliert. Für diese Protokolle gilt Ziffer 3.5.
 
@@ -190,7 +190,7 @@ Unser Server protokolliert je Vorgang die Transaktionsnummer, die Umgebung, das 
 
 **Empfänger:** Apple für die beim Kauf übermittelte Kennung; Google Ireland Limited für die Speicherung auf unseren Servern (Ziffern 3.2 und 3.5).
 
-**Speicherdauer:** Den Kaufbeleg bewahren wir in der Regel zehn Jahre ab Ende des Kalenderjahres auf, in dem der Kauf stattfand — auch über eine Löschung Ihres Nutzerkontos hinaus. Die Zuordnung zu Ihrem Nutzerkonto entfernen wir mit der Kontolöschung; danach ist nur noch festgehalten, dass und wann sie entfernt wurde. Dasselbe gilt für Testkäufe, etwa aus der App-Prüfung durch Apple oder aus TestFlight.
+**Speicherdauer:** Den Kaufbeleg bewahren wir in der Regel zehn Jahre ab Ende des Kalenderjahres auf, in dem der Kauf stattfand — auch über eine Löschung Ihres Nutzerkontos hinaus. Die Zuordnung zu Ihrem Nutzerkonto entfernen wir mit der Kontolöschung, abgesehen von den Serverprotokollen (Ziffer 3.5); danach ist nur noch festgehalten, dass und wann sie entfernt wurde. Dasselbe gilt für Testkäufe, etwa aus der App-Prüfung durch Apple oder aus TestFlight.
 
 **Drittland:** Was Apple in eigener Verantwortung verarbeitet und wohin Apple Daten übermittelt, ergibt sich aus den Datenschutzhinweisen von Apple. Für unsere eigene Speicherung gilt Ziffer 8.
 
@@ -299,7 +299,7 @@ Für Nutzer unter 16 Jahren ist die Einwilligung eines Erziehungsberechtigten er
 
 **Weg 2 — Bestätigung durch den Trainer.** Liegt dem Trainer eine schriftliche Einwilligung der Erziehungsberechtigten vor, kann er dies in der App bestätigen. Wir speichern in diesem Fall, dass eine Bestätigung vorliegt, den Zeitpunkt und die Kennung des bestätigenden Trainers. Diese Angaben sind für die Trainer aller Teams sichtbar, denen der Athlet angehört. Das schriftliche Original verbleibt beim Trainer; wir erhalten es nicht. Auch hier findet keine Identitätsprüfung durch uns statt.
 
-**Zahlungsfreigabe bei Minderjährigen.** Schließt ein minderjähriger Nutzer ein kostenpflichtiges Abonnement ab, benötigt er dafür die Zustimmung seiner gesetzlichen Vertreter (§§ 106–108 BGB). Für den Nachweis speichern wir den Namen und die E-Mail-Adresse des zustimmenden Erziehungsberechtigten sowie die Angabe, dass die Zustimmung erklärt wurde. Diese Angaben verwenden wir ausschließlich als Nachweis der Wirksamkeit des Vertrags und löschen sie mit dem Nutzerkonto, soweit keine gesetzliche Aufbewahrungspflicht nach Ziffer 9 entgegensteht.
+**Zahlungsfreigabe bei Minderjährigen.** Schließt ein minderjähriger Nutzer einen kostenpflichtigen Vertrag ab, benötigt er dafür die Zustimmung seiner gesetzlichen Vertreter (§§ 106–108 BGB). Für den Nachweis speichern wir den Namen und die E-Mail-Adresse des zustimmenden Erziehungsberechtigten sowie die Angabe, dass die Zustimmung erklärt wurde. Diese Angaben verwenden wir ausschließlich als Nachweis der Wirksamkeit des Vertrags und löschen sie mit dem Nutzerkonto, soweit keine gesetzliche Aufbewahrungspflicht nach Ziffer 9 entgegensteht.
 
 **Rechtsgrundlage:** für die Einwilligung nach Weg 1 und Weg 2 Art. 6 Abs. 1 lit. a in Verbindung mit Art. 8 DSGVO; für die Zahlungsfreigabe Art. 6 Abs. 1 lit. c in Verbindung mit Art. 6 Abs. 1 lit. b DSGVO.
 
@@ -369,14 +369,14 @@ Beim In-App-Kauf (Ziffer 3.4) verarbeitet Apple Daten in eigener Verantwortung; 
 | Team- und Trainingsdaten | Unbegrenzt. Weder der Ablauf einer Trainerlizenz noch die Löschung des Trainerkontos führt zu einer automatischen Löschung des Teams — damit eine Reaktivierung möglich bleibt und die übrigen Teammitglieder ihre Daten behalten. Gelöscht wird jeweils nur die Mitgliedschaft des Nutzers, der sein Konto löscht. |
 | Push-Token | Bis zum Widerruf der Benachrichtigung oder zur Kontolöschung |
 | Crash-Berichte | Gemäß der Aufbewahrungsfrist von Firebase Crashlytics |
-| Token für die Elterneinwilligung | 7 Tage |
+| Token für die Elterneinwilligung | Bis zur Löschung des Kontos |
 | Nachweis der Elterneinwilligung sowie Name und E-Mail-Adresse eines Erziehungsberechtigten (Ziffer 5) | Bis zur Kontolöschung, soweit keine gesetzliche Aufbewahrungspflicht entgegensteht |
 | Zahlungs- und Rechnungsdaten | 10 Jahre (§ 147 AO, § 257 HGB) — auch über eine Kontolöschung hinaus |
 | Lizenzcode- und Bestelldaten (Leistungsumfang, Käufer-E-Mail, Bestell- und Zahlungsreferenz, Ausgabezeitpunkt, Ende des Einlösefensters, Status, Einlösezeitpunkt) | In der Regel 10 Jahre ab Ende des Kalenderjahres, in dem das Einlösefenster endet (§ 147 AO) — auch über eine Kontolöschung hinaus |
 | Zuordnung eines eingelösten Lizenzcodes zu Ihrem Nutzerkonto | Bis zur Kontolöschung; danach bleibt nur festgehalten, dass und wann der Code eingelöst wurde |
 | Zahl fehlgeschlagener Einlöseversuche | Bis zur Kontolöschung |
 | Kaufbelege aus In-App-Käufen (Transaktionsnummern, Produkt, Kaufzeitpunkt, Umgebung, Land des App-Store-Kontos, gewährte Laufzeit, Eingangs- und Widerrufszeitpunkt) | In der Regel 10 Jahre ab Ende des Kalenderjahres des Kaufs (§ 147 AO) — auch über eine Kontolöschung hinaus |
-| Zuordnung eines In-App-Kaufs zu Ihrem Nutzerkonto | Bis zur Kontolöschung; danach bleibt nur festgehalten, dass und wann die Zuordnung entfernt wurde |
+| Zuordnung eines In-App-Kaufs zu Ihrem Nutzerkonto | Bis zur Kontolöschung, abgesehen von den Serverprotokollen (Ziffer 3.5); danach bleibt nur festgehalten, dass und wann die Zuordnung entfernt wurde |
 | Fehlversuche beim Team-Beitritt (Zahl und Zeitpunkt des letzten Fehlversuchs) | Bis zum erfolgreichen Beitritt, spätestens bis zur Kontolöschung |
 | Bestätigungen des Trainers (Vertrag zur Auftragsverarbeitung, Volljährigkeit) | Bis zur Kontolöschung |
 | Serverprotokolle (Ziffer 3.5) | Für die Dauer der Protokollaufbewahrung unseres Cloud-Anbieters |
@@ -390,7 +390,7 @@ Mit der Kontolöschung löschen wir Ihre personenbezogenen Daten auf unseren Ser
 
 Die Datenschutz-Grundverordnung gilt für diese Daten unverändert weiter. Nach **Art. 17 Abs. 3 lit. b DSGVO** entfällt lediglich unsere **Pflicht zur Löschung**, soweit die Verarbeitung zur Erfüllung einer rechtlichen Verpflichtung erforderlich ist. Ihre übrigen Rechte bleiben davon unberührt: Sie können weiterhin Auskunft (Art. 15 DSGVO) und Berichtigung (Art. 16 DSGVO) verlangen und die Einschränkung der Verarbeitung (Art. 18 DSGVO) geltend machen.
 
-Betroffen sind Zahlungs- und Rechnungsdaten aus Käufen außerhalb der App (einschließlich früherer Abonnements), die Kaufbelege aus In-App-Käufen im App Store sowie die Daten zu Prepaid-Lizenzcodes. Die Zuordnung eines eingelösten Codes oder eines In-App-Kaufs zu Ihrem Nutzerkonto gehört nicht dazu: Sie entfernen wir mit der Kontolöschung und halten nur noch fest, dass und wann der Code eingelöst beziehungsweise die Zuordnung entfernt wurde.
+Betroffen sind Zahlungs- und Rechnungsdaten aus Käufen außerhalb der App (einschließlich früherer Abonnements), die Kaufbelege aus In-App-Käufen im App Store sowie die Daten zu Prepaid-Lizenzcodes. Die Zuordnung eines eingelösten Codes oder eines In-App-Kaufs zu Ihrem Nutzerkonto gehört nicht dazu: Sie entfernen wir mit der Kontolöschung, abgesehen von den Serverprotokollen (Ziffer 3.5), und halten nur noch fest, dass und wann der Code eingelöst beziehungsweise die Zuordnung entfernt wurde.
 
 Diese Daten verarbeiten wir ausschließlich für den genannten Aufbewahrungszweck. Ein Zugriff aus der App heraus besteht nicht. Nach Ablauf der Aufbewahrungsfrist besteht kein Aufbewahrungsgrund mehr; die Daten werden dann gelöscht.
 
