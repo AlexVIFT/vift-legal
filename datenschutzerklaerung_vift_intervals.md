@@ -1,7 +1,7 @@
 # Datenschutzerklärung
 
 **VIFT Intervals**
-Stand: Dezember 2026 · Version 1.1
+Stand: Dezember 2026 · Version 1.2
 
 ---
 
@@ -20,6 +20,8 @@ Telefon: +49 152 01982502
 ---
 
 ## 2. Allgemeines zur Datenverarbeitung
+
+Diese Erklärung gilt neben der App auch für Anfragen über unsere Website, für Geschäftskontakte und für unsere Auftritte auf LinkedIn und Instagram. Dafür gelten die Ziffern 15 (Geschäftskontakte und Akquise), 16 (Anfragen über die Website und Folge-Mails), 17 (Freigaben für Zitate, Namen, Fotos und Logos) und 18 (Auftritte auf LinkedIn und Instagram). Die Ziffern 3 bis 6 betreffen die App.
 
 ### 2.1 Umfang der Verarbeitung personenbezogener Daten
 
@@ -345,6 +347,14 @@ Personenbezogene Daten werden nur in folgenden Fällen an Dritte weitergegeben:
 | Apple Distribution International Ltd. | In-App-Kauf in der iOS-App: Verkauf, Zahlungsabwicklung und Erstattung; erhält beim Kauf eine aus der Kennung Ihres Nutzerkontos abgeleitete Kennung (Ziffer 3.4) | nach den Datenschutzhinweisen von Apple | Eigener Verantwortlicher; Vertrag zwischen Ihnen und Apple |
 | Trainer / Coaches | Trainings- und Leistungsdaten der eigenen Teammitglieder | DE / EU | Vertragserfüllung (Teammitgliedschaft) |
 | Empfänger eines vom Trainer weitergegebenen PDF-Berichts (Ziffer 3.3) | vom Trainer bestimmt; die Weitergabe erfolgt durch ihn und liegt außerhalb unseres Einflussbereichs | vom Trainer bestimmt | Vertragserfüllung (Teammitgliedschaft); Zweckbindung nach Ziffer 3.3 |
+| **Geschäftskontakte, Anfragen und Social Media, nicht die App** | | | |
+| Anthropic Ireland, Limited (KI-Assistent Claude) | Verarbeitung von Kontaktliste, Anfragen und Notizen, wenn Claude sie liest oder bearbeitet (Ziffern 15 und 16) | EU / USA und weitere Drittländer (Ziffer 8) | Eigener Verantwortlicher nach den Verbraucher-Bedingungen von Anthropic; kein Vertrag zur Auftragsverarbeitung. Das Training mit unseren Inhalten ist im verwendeten Konto ausgeschaltet; Ausnahmen nach den Bedingungen von Anthropic sind möglich (Ziffer 15). |
+| Google Ireland Limited (Firebase) | Formular und Speicherung der Anfragen über die Website (Ziffer 16) | EU / USA | Standardvertragsklauseln |
+| Google Ireland Limited (Gmail) | Mails an Geschäftskontakte und Anfragende | EU / USA | Standardvertragsklauseln |
+| LinkedIn Ireland Unlimited Company | Unser Auftritt auf LinkedIn und die Statistiken dazu (Ziffer 18) | nach den Datenschutzhinweisen von LinkedIn | Gemeinsame Verantwortung für die Seiten-Statistiken (Art. 26 DSGVO), im Übrigen eigener Verantwortlicher |
+| Meta Platforms Ireland Limited | Unser Auftritt auf Instagram und die Statistiken dazu (Ziffer 18) | nach den Datenschutzhinweisen von Meta | Gemeinsame Verantwortung für die Seiten-Statistiken (Art. 26 DSGVO), im Übrigen eigener Verantwortlicher |
+
+Die Zeilen unter „Geschäftskontakte, Anfragen und Social Media“ betreffen nicht die App. Für die App gilt der folgende Satz:
 
 Eine Weitergabe an sonstige Dritte, insbesondere zu Werbezwecken, findet nicht statt.
 
@@ -357,6 +367,8 @@ Einige der von uns eingesetzten Dienstleister haben ihren Sitz in den USA oder v
 Die Übermittlung erfolgt auf Grundlage geeigneter Garantien gemäß Art. 46 DSGVO, insbesondere auf Basis von **EU-Standardvertragsklauseln (SCC)**. Zusätzlich sind einige dieser Anbieter unter dem **EU-U.S. Data Privacy Framework** zertifiziert.
 
 Beim In-App-Kauf (Ziffer 3.4) verarbeitet Apple Daten in eigener Verantwortung; maßgeblich sind insoweit die Datenschutzhinweise von Apple.
+
+**Geschäftskontakte, Anfragen und Social Media, nicht die App:** Anthropic Ireland, Limited überträgt Daten in die USA und in weitere Drittländer. Nach den Datenschutzhinweisen von Anthropic (gültig ab 10. September 2026, gelesen am 6. Dezember 2026) stützt sich Anthropic dafür auf Angemessenheitsbeschlüsse oder Standardvertragsklauseln, in bestimmten Fällen auf gesetzliche Ausnahmen. Eine eigene Garantie dafür geben wir nicht ab. Weitere Informationen: https://www.anthropic.com/legal/privacy. Für LinkedIn und Meta gelten deren Datenschutzhinweise.
 
 ---
 
@@ -460,6 +472,8 @@ Wesentliche Änderungen dieser Datenschutzerklärung — neue Datenkategorien, n
 
 Redaktionelle Änderungen werden mit dem nächsten Update der App wirksam.
 
+**Fassung 1.2 (6. Dezember 2026):** Neu sind die Ziffern 15 bis 18 (Geschäftskontakte, Anfragen über die Website, Freigaben, Auftritte auf LinkedIn und Instagram) sowie die gekennzeichneten Zeilen in Ziffer 7 und der gekennzeichnete Absatz in Ziffer 8. Sie betreffen nicht die App. Für die Verarbeitung in der App ändert sich nichts; eine erneute Einwilligung in der App ist dafür nicht vorgesehen.
+
 ---
 
 ## 14. Kontakt bei Datenschutzfragen
@@ -472,5 +486,93 @@ Telefon: +49 152 01982502
 
 ---
 
-*Stand: Dezember 2026 · Version 1.1*
+## 15. Geschäftskontakte und Akquise
+
+Dieser Abschnitt gilt nicht für die App. Er betrifft Ansprechpersonen in Vereinen und Verbänden.
+
+**Zweck:** Wir sprechen Vereine, Verbände und ihre Funktionsträger:innen an, stellen VIFT Intervals vor und bahnen eine Testphase und Lizenzen an.
+
+**Woher die Daten stammen:** aus öffentlichen Quellen (Websites von Vereinen und Verbänden, Portale von Ligen und Staffeln), aus einer Empfehlung oder persönlichen Bekanntschaft oder aus einem Gespräch vor Ort, wenn Sie es erlauben.
+
+**Daten:** Name, Organisation, Funktion, dienstliche Telefonnummer und E-Mail-Adresse, die Quelle, der Verlauf unserer Kontakte, Ihre Erlaubnisse mit Datum und Kanal sowie Gesprächsnotizen zum Bedarf. Wir führen sie in einer Excel-Datei auf dem Rechner des Verantwortlichen.
+
+**Rechtsgrundlagen:**
+
+- Anruf und Kontaktliste: Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist, Vereinen und Verbänden unser Angebot vorzustellen.
+- E-Mails mit Werbung: nur mit Ihrer Einwilligung, Art. 6 Abs. 1 lit. a DSGVO. Wir fragen sie im Gespräch für jeden Zweck einzeln und vermerken sie mit Datum.
+- Antworten auf eine Anfrage von Ihnen: Art. 6 Abs. 1 lit. b DSGVO.
+
+**Empfänger:** Anthropic Ireland, Limited, wenn der KI-Assistent Claude die Kontaktliste, Anfragen oder Notizen liest oder bearbeitet. Anthropic ist dabei eigener Verantwortlicher nach den Verbraucher-Bedingungen von Anthropic. Einen Vertrag zur Auftragsverarbeitung gibt es nicht. Das Training mit unseren Inhalten ist im verwendeten Konto ausgeschaltet. Nach den Bedingungen von Anthropic sind Ausnahmen möglich, etwa wenn Inhalte zur Sicherheitsprüfung markiert oder als Feedback gemeldet werden. Außerdem Google Ireland Limited (Gmail) für den Versand von E-Mails. Siehe Ziffern 7 und 8.
+
+**Speicherdauer:** Wir löschen Ihre Daten 24 Monate nach dem letzten Kontakt. Widersprechen Sie der Werbung, bleibt nur ein Sperrvermerk (Name, Organisation, Datum), damit kein neuer Anruf kommt. Nachweise einer Einwilligung bewahren wir bis 3 Jahre nach ihrem Ende auf.
+
+Sie müssen uns keine Daten bereitstellen. Eine automatisierte Entscheidung findet nicht statt. Ihre Rechte nach Ziffer 10 und das Beschwerderecht nach Ziffer 11 gelten auch hier.
+
+> **Widerspruch gegen Werbung**
+>
+> Sie können der Verarbeitung Ihrer Daten für Werbung jederzeit ohne Begründung widersprechen (Art. 21 Abs. 2 und 3 DSGVO). Schreiben Sie an alexander-braun@mbbraun.de, sagen Sie es am Telefon oder antworten Sie kurz auf eine unserer Nachrichten. Danach verwenden wir Ihre Daten nicht mehr für Werbung.
+
+---
+
+## 16. Anfragen über die Website und Folge-Mails
+
+Dieser Abschnitt gilt nicht für die App. Er betrifft das Anfrageformular auf unserer Website.
+
+**Daten:** Name, E-Mail-Adresse, Organisation (freiwillig), Rolle, Anliegen, Nachricht (freiwillig) und Ihre Bestätigung, mindestens 18 Jahre alt zu sein. Anfragen nehmen wir nur von Erwachsenen an. Eltern fragen für ihr Kind an.
+
+**Zweck:** Wir beantworten Ihre Anfrage, schicken Ihnen einen Testcode und eine Kurzanleitung und klären Rückfragen dazu. Nach dem Absenden erhalten Sie eine Eingangsbestätigung per E-Mail.
+
+**Rechtsgrundlage:** Art. 6 Abs. 1 lit. b DSGVO.
+
+### Folge-Mails
+
+Wenn Sie es im Formular ankreuzen, schicken wir Ihnen vor dem Ende Ihrer Testphase Informationen und ein Angebot per E-Mail. Das ist freiwillig. Die Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 7 Abs. 2 Nr. 2 UWG) wird erst wirksam, wenn Sie den Link in einer Bestätigungsmail anklicken (Double-Opt-in).
+
+Zum Nachweis speichern wir den Zeitpunkt Ihrer Anfrage, den Zeitpunkt Ihrer Bestätigung und die Version des Einwilligungstexts. Eine IP-Adresse speichern wir dafür nicht. Klicken Sie den Link nicht an, löschen wir die Angaben zu den Folge-Mails nach 30 Tagen. Ihre Anfrage bleibt davon unberührt.
+
+Sie können die Einwilligung jederzeit widerrufen: per E-Mail an alexander-braun@mbbraun.de oder über den Link in jeder Folge-Mail. Der Widerruf wirkt für die Zukunft.
+
+**Empfänger:** Google Ireland Limited (Firebase für das Formular, Gmail für die E-Mails). Hilft der KI-Assistent Claude bei der Antwort, erhält auch Anthropic Ireland, Limited die Angaben (Ziffern 7 und 8, Einzelheiten zu Anthropic in Ziffer 15).
+
+**Speicherdauer:** Die Anfrage speichern wir bis zur Erledigung. Danach behandeln wir sie wie einen Geschäftskontakt und löschen sie 24 Monate nach dem letzten Kontakt (Ziffer 15). Den Nachweis der Einwilligung bewahren wir bis 3 Jahre nach dem Widerruf auf.
+
+Ihre Rechte nach Ziffer 10 und das Beschwerderecht nach Ziffer 11 gelten auch hier.
+
+---
+
+## 17. Freigaben für Zitate, Namen, Fotos und Logos
+
+Dieser Abschnitt gilt nicht für die App. Wir veröffentlichen eine Aussage, einen Namen, ein Foto oder ein Logo von Ihnen nur mit Ihrer Einwilligung (Art. 6 Abs. 1 lit. a, Art. 7 DSGVO, § 22 KUG).
+
+- Sie erteilen die Freigabe als Antwort per E-Mail mit dem Wortlaut oder mit Ihrer Unterschrift.
+- Bei Minderjährigen geben die Sorgeberechtigten die Freigabe. Ab 14 Jahren muss zusätzlich das Kind zustimmen.
+- Ein Logo und den Vereinsnamen geben nur vertretungsberechtigte Personen frei.
+
+**Wo wir veröffentlichen:** auf unserer Website, auf LinkedIn und auf Instagram. Dort ist die Veröffentlichung öffentlich und liegt auch bei den Plattformen (Ziffer 18).
+
+**Widerruf:** Sie können die Freigabe jederzeit für die Zukunft widerrufen. Wir entfernen die Inhalte danach ohne schuldhaftes Zögern aus unseren eigenen Kanälen.
+
+**Nachweis:** Wir bewahren die Freigabe auf, solange wir die Aussage nutzen, danach 3 Jahre.
+
+---
+
+## 18. Auftritte auf LinkedIn und Instagram
+
+Dieser Abschnitt gilt nicht für die App. Wir betreiben Auftritte auf [LinkedIn](https://www.linkedin.com/company/vift-intervals) und [Instagram](https://www.instagram.com/vift_intervals).
+
+**Betreiber der Plattformen:** LinkedIn Ireland Unlimited Company, Wilton Place, Dublin 2, Irland, und Meta Platforms Ireland Limited, Merrion Road, Dublin 4, Irland. Auf deren eigene Verarbeitung haben wir keinen Einfluss. Dafür gelten die Datenschutzhinweise der Plattformen.
+
+**Gemeinsame Verantwortung:** Für die Statistiken zu unseren Auftritten sind wir mit der jeweiligen Plattform gemeinsam verantwortlich (Art. 26 DSGVO, EuGH C-210/16). Die Vereinbarungen der Plattformen: [LinkedIn](https://legal.linkedin.com/pages-joint-controller-addendum), [Meta](https://www.facebook.com/legal/terms/page_controller_addendum).
+
+**Rechtsgrundlage:** Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist, über unser Angebot zu informieren und uns mit Interessierten auszutauschen.
+
+**Nachrichten und Kommentare:** Wir antworten darauf. In die Kontaktliste (Ziffer 15) übernehmen wir Sie nur mit Ihrem Einverständnis. Werbenachrichten schicken wir nur mit Ihrer Einwilligung.
+
+**Ihre Rechte:** Sie können sie bei uns oder direkt bei der Plattform geltend machen (Ziffer 10).
+
+Auf unserer Website setzen wir kein Tracking-Pixel von LinkedIn oder Meta ein.
+
+---
+
+*Stand: Dezember 2026 · Version 1.2*
 *VIFT Intervals – Alexander Braun, Solingen*
