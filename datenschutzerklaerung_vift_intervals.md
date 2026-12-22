@@ -1,7 +1,7 @@
 # Datenschutzerklärung
 
 **VIFT Intervals**
-Stand: Dezember 2026 · Version 1.2
+Stand: Dezember 2026 · Version 1.2, ergänzt am 22.12.2026
 
 ---
 
@@ -93,6 +93,7 @@ Wir verarbeiten die folgenden Daten:
 - einzelne Wiederholungen mit Zeiten und Zielzeiten
 - subjektives Belastungsempfinden (RPE) je Wiederholung und je Session
 - Ermüdungs-, Streuungs- und Miss-Kennzahlen
+- bei Sprint-Einheiten (RST und SIT) die Intensität, also der Anteil Ihrer maximalen Sprintgeschwindigkeit, aus dem die App die Zielzeit berechnet; bei SIT zusätzlich ein Korrekturwert in Prozentpunkten: So stark hat die App diesen Anteil anhand Ihrer bisherigen Einheiten angepasst, um die Zielzeit zu treffen
 - Saisonphase
 - Trainingszuweisungen samt Ihren Antworten: der Stand Ihrer Antwort (zum Beispiel angenommen, abgelehnt oder erledigt) mit Zeitpunkt; bei einer Ablehnung ein Grund (Verletzung, Krankheit, Belastungssteuerung oder Sonstiges; vorausgewählt ist „Sonstiges") und ein freiwilliger Freitext
 
@@ -121,7 +122,7 @@ Tritt ein Athlet einem Team bei, erhält der Trainer dieses Teams Zugriff auf di
 
 Für den Trainer sichtbar sind:
 
-- **Trainingsdaten aus Team-Sessions:** die einzelnen Trainingseinheiten mit Wiederholungen, Zeiten und Zielzeiten, dem subjektiven Belastungsempfinden (RPE) sowie den Ermüdungs-, Streuungs- und Miss-Kennzahlen — und die daraus in der App berechneten Auswertungen und Trendverläufe.
+- **Trainingsdaten aus Team-Sessions:** die einzelnen Trainingseinheiten mit Wiederholungen, Zeiten und Zielzeiten, dem subjektiven Belastungsempfinden (RPE) sowie den Ermüdungs-, Streuungs- und Miss-Kennzahlen, bei Sprint-Einheiten außerdem der Intensität und dem Korrekturwert (Ziffer 3.2) — und die daraus in der App berechneten Auswertungen und Trendverläufe.
 - **Angaben aus der Teammitgliedschaft:** Anzeigename, E-Mail-Adresse, Rolle im Team, Beitrittsdatum, die Angabe, ob der Athlet unter 16 Jahre alt ist, sowie der Stand der Kennzeichen zur Eltern- und Datenfreigabe.
 - **Profilangaben, die der Athlet für sein Team hinterlegt:** Spielposition, Gewicht und Körpergröße.
 - **Antworten auf Trainingszuweisungen:** die Antworten der Athleten seines Teams auf die Zuweisungen in diesem Team, einschließlich des Ablehnungsgrunds und des Freitexts (Ziffer 3.2).
@@ -391,6 +392,7 @@ Beim In-App-Kauf (Ziffer 3.4) verarbeitet Apple Daten in eigener Verantwortung; 
 | Zuordnung eines In-App-Kaufs zu Ihrem Nutzerkonto | Bis zur Kontolöschung, abgesehen von den Serverprotokollen (Ziffer 3.5); danach bleibt nur festgehalten, dass und wann die Zuordnung entfernt wurde |
 | Fehlversuche beim Team-Beitritt (Zahl und Zeitpunkt des letzten Fehlversuchs) | Bis zum erfolgreichen Beitritt, spätestens bis zur Kontolöschung |
 | Bestätigungen des Trainers (Vertrag zur Auftragsverarbeitung, Volljährigkeit) | Bis zur Kontolöschung |
+| Vermerk nach der Löschung eines Trainerkontos mit laufender Teamlizenz (Konto-Kennung und Enddatum der Lizenz) | Bis zum Ende der bezahlten Laufzeit, danach wird er gelöscht. Er erhält den Athleten des Teams den bezahlten Zugang (Art. 6 Abs. 1 lit. f, Art. 17 Abs. 3 lit. e DSGVO). |
 | Serverprotokolle (Ziffer 3.5) | Für die Dauer der Protokollaufbewahrung unseres Cloud-Anbieters |
 | Antworten auf Trainingszuweisungen (Ziffer 3.2) | Bleiben dem Team zugeordnet gespeichert — auch nach dem Austritt aus dem Team und nach der Kontolöschung. Wünschen Sie die Löschung, wenden Sie sich an die in Ziffer 14 genannte Adresse. |
 | Lokale Gerätedaten (Einstellungen, Athletenprofil, Trainingshistorie, lokale Datenbank, ggf. Zugangsdaten) | Bis zur App-Deinstallation oder Datenlöschung auf dem Gerät |
@@ -398,7 +400,7 @@ Beim In-App-Kauf (Ziffer 3.4) verarbeitet Apple Daten in eigener Verantwortung; 
 
 ### Aufbewahrung über die Kontolöschung hinaus
 
-Mit der Kontolöschung löschen wir Ihre personenbezogenen Daten auf unseren Servern. Davon ausgenommen sind Daten, für die wir einer gesetzlichen Aufbewahrungspflicht unterliegen — insbesondere Aufzeichnungen und Belege über kostenpflichtige Leistungen (§ 147 AO, § 257 HGB).
+Mit der Kontolöschung löschen wir Ihre personenbezogenen Daten auf unseren Servern. Davon ausgenommen sind Daten, für die wir einer gesetzlichen Aufbewahrungspflicht unterliegen — insbesondere Aufzeichnungen und Belege über kostenpflichtige Leistungen (§ 147 AO, § 257 HGB). Löscht ein Trainer sein Konto, während seine Teamlizenz noch läuft, bleibt außerdem bis zu deren Ende ein Vermerk aus seiner Konto-Kennung und dem Enddatum der Lizenz gespeichert, damit die Athleten des Teams ihren bezahlten Zugang behalten; danach wird auch er gelöscht.
 
 Die Datenschutz-Grundverordnung gilt für diese Daten unverändert weiter. Nach **Art. 17 Abs. 3 lit. b DSGVO** entfällt lediglich unsere **Pflicht zur Löschung**, soweit die Verarbeitung zur Erfüllung einer rechtlichen Verpflichtung erforderlich ist. Ihre übrigen Rechte bleiben davon unberührt: Sie können weiterhin Auskunft (Art. 15 DSGVO) und Berichtigung (Art. 16 DSGVO) verlangen und die Einschränkung der Verarbeitung (Art. 18 DSGVO) geltend machen.
 
@@ -419,7 +421,7 @@ Sie haben das Recht, eine Bestätigung darüber zu verlangen, ob wir personenbez
 Sie haben das Recht, unverzügliche Berichtigung unrichtiger oder unvollständiger personenbezogener Daten zu verlangen. Ihre Profildaten können Sie direkt in der App anpassen: als Athlet unter **Einstellungen → Profil bearbeiten**, als Trainer unter **Einstellungen → Trainingsprofil**.
 
 ### 10.3 Recht auf Löschung (Art. 17 DSGVO)
-Sie haben das Recht, die Löschung Ihrer personenbezogenen Daten zu verlangen. Die Kontolöschung können Sie direkt in der App vornehmen: unter **Einstellungen → Aktionen → Account löschen** sowie über den Eintrag „Account löschen" auf den Bildschirmen, die die Nutzung der App sperren — bei der Einwilligung in die Datenverarbeitung, bei der Bestätigung des Vertrags zur Auftragsverarbeitung (Trainer), bei der Altersprüfung, beim Warten auf die Einwilligung der Erziehungsberechtigten, auf der Zugangsfläche ohne gültigen Zugang (Athlet und Trainer) und beim Hinweis auf einen geplanten Zugang. Mit der Kontolöschung werden alle personenbezogenen Daten auf unseren Servern gelöscht, soweit keine gesetzliche Aufbewahrungspflicht entgegensteht; welche Daten einem Team zugeordnet gespeichert bleiben, regelt Ziffer 9. Die in Ziffer 3.6 genannten lokalen Daten verbleiben auf Ihrem Gerät; Sie entfernen sie, indem Sie die App deinstallieren oder ihre Daten in den Systemeinstellungen löschen.
+Sie haben das Recht, die Löschung Ihrer personenbezogenen Daten zu verlangen. Die Kontolöschung können Sie direkt in der App vornehmen: unter **Einstellungen → Aktionen → Account löschen** sowie über den Eintrag „Account löschen" auf den Bildschirmen, die die Nutzung der App sperren — bei der Einwilligung in die Datenverarbeitung, bei der Bestätigung des Vertrags zur Auftragsverarbeitung (Trainer), bei der Altersprüfung, beim Warten auf die Einwilligung der Erziehungsberechtigten, auf der Zugangsfläche ohne gültigen Zugang (Athlet und Trainer) und beim Hinweis auf einen geplanten Zugang. Mit der Kontolöschung werden alle personenbezogenen Daten auf unseren Servern gelöscht, soweit keine gesetzliche Aufbewahrungspflicht entgegensteht; welche Daten darüber hinaus gespeichert bleiben, regelt Ziffer 9. Die in Ziffer 3.6 genannten lokalen Daten verbleiben auf Ihrem Gerät; Sie entfernen sie, indem Sie die App deinstallieren oder ihre Daten in den Systemeinstellungen löschen.
 
 ### 10.4 Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)
 Sie haben das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.
@@ -473,6 +475,8 @@ Wesentliche Änderungen dieser Datenschutzerklärung — neue Datenkategorien, n
 Redaktionelle Änderungen werden mit dem nächsten Update der App wirksam.
 
 **Fassung 1.2 (6. Dezember 2026):** Neu sind die Ziffern 15 bis 18 (Geschäftskontakte, Anfragen über die Website, Freigaben, Auftritte auf LinkedIn und Instagram) sowie die gekennzeichneten Zeilen in Ziffer 7 und der gekennzeichnete Absatz in Ziffer 8. Sie betreffen nicht die App. Für die Verarbeitung in der App ändert sich nichts; eine erneute Einwilligung in der App ist dafür nicht vorgesehen.
+
+**Ergänzung der Fassung 1.2 (22.12.2026):** Ziffer 3.2 nennt jetzt ausdrücklich zwei Werte, die die App bei Sprint-Einheiten aus Ihren Trainingsdaten berechnet (Intensität und Korrekturwert), Ziffer 3.3, dass der Trainer Ihres Teams sie sieht. Ziffer 9 nennt den Vermerk, der nach der Löschung eines Trainerkontos bis zum Ende der bezahlten Laufzeit bleibt. Neue Empfänger oder Zwecke kommen nicht hinzu; eine erneute Einwilligung ist dafür nicht vorgesehen. Die App übernimmt den Text mit der nächsten Fassung.
 
 ---
 
@@ -574,5 +578,5 @@ Auf unserer Website setzen wir kein Tracking-Pixel von LinkedIn oder Meta ein.
 
 ---
 
-*Stand: Dezember 2026 · Version 1.2*
+*Stand: Dezember 2026 · Version 1.2, ergänzt am 22.12.2026*
 *VIFT Intervals – Alexander Braun, Solingen*
