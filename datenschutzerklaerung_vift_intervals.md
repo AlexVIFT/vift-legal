@@ -1,7 +1,7 @@
 # Datenschutzerklärung
 
 **VIFT Intervals**
-Stand: Dezember 2026 · Version 1.2, ergänzt am 22.12.2026
+Stand: Dezember 2026 · Version 1.2, ergänzt am 22.12.2026 und 23.12.2026
 
 ---
 
@@ -166,6 +166,8 @@ Zu einem Code speichern wir den Leistungsumfang (Produkt, Sportart, Rolle, Laufz
 Kaufen Sie einen Lizenzcode, speichern wir die Angaben zum Kauf (Produkt, Laufzeit, Ihre E-Mail-Adresse, Bestell- und Zahlungsreferenz sowie Ausgabe- und Einlösezeitpunkt) aufgrund der steuerrechtlichen Aufbewahrungspflicht nach § 147 AO in der Regel zehn Jahre ab Ende des Kalenderjahres, in dem die Einlösefrist des Codes endet (Art. 6 Abs. 1 lit. c DSGVO); in dieser Zeit nutzen wir sie ausschließlich zu diesem Zweck, und auch eine Löschung Ihres Nutzerkontos beendet diese Aufbewahrung nicht. Die Datenschutz-Grundverordnung gilt für diese Daten weiterhin: Nach Art. 17 Abs. 3 lit. b DSGVO entfällt lediglich unsere Pflicht, sie vor Fristablauf zu löschen – Ihre Rechte auf Auskunft, Berichtigung und Einschränkung der Verarbeitung (Art. 15, 16 und 18 DSGVO) bleiben bestehen. Wird ein Code über ein Nutzerkonto eingelöst, speichern wir die Zuordnung zu diesem Konto nur, solange es besteht; mit der Kontolöschung entfernen wir sie, abgesehen von den Serverprotokollen (Ziffer 3.5); danach ist nur noch festgehalten, dass und wann der Code eingelöst wurde.
 
 Die gekauften Codes senden wir per E-Mail an die Adresse des Käufers. Für den Versand nutzen wir Gmail, einen E-Mail-Dienst der Google Ireland Limited; dabei werden die E-Mail-Adresse des Käufers und der Inhalt der Nachricht einschließlich der Codes an Google übermittelt (Ziffern 7 und 8).
+
+**Widerruf eines Kaufs.** Widerrufen Sie einen Kauf über das Formular auf unserer Website, speichern wir Ihren Namen, Ihre E-Mail-Adresse, Ihre Angabe zum Vertrag, Datum und Uhrzeit des Eingangs und ob die Eingangsbestätigung versandt wurde. Eine IP-Adresse speichern wir dabei nicht. Wir brauchen die Angaben, um den Eingang zu bestätigen, den Widerruf zu bearbeiten und beides nachweisen zu können (Art. 6 Abs. 1 lit. b und lit. c DSGVO, § 356a BGB). Empfänger ist Google Ireland Limited (Firebase für den Eingang, Gmail für die E-Mails), siehe Ziffern 7 und 8.
 
 **Zweck:** Ausgabe, Einlösung und Sperrung von Lizenzcodes, Missbrauchsvermeidung, Rechnungsstellung und Einhaltung steuerrechtlicher Verpflichtungen.
 
@@ -392,6 +394,7 @@ Beim In-App-Kauf (Ziffer 3.4) verarbeitet Apple Daten in eigener Verantwortung; 
 | Zuordnung eines In-App-Kaufs zu Ihrem Nutzerkonto | Bis zur Kontolöschung, abgesehen von den Serverprotokollen (Ziffer 3.5); danach bleibt nur festgehalten, dass und wann die Zuordnung entfernt wurde |
 | Fehlversuche beim Team-Beitritt (Zahl und Zeitpunkt des letzten Fehlversuchs) | Bis zum erfolgreichen Beitritt, spätestens bis zur Kontolöschung |
 | Bestätigungen des Trainers (Vertrag zur Auftragsverarbeitung, Volljährigkeit) | Bis zur Kontolöschung |
+| Widerrufserklärungen zu Käufen (Ziffer 3.4) | 3 Jahre ab Ende des Kalenderjahres des Eingangs |
 | Vermerk nach der Löschung eines Trainerkontos mit laufender Teamlizenz (Konto-Kennung und Enddatum der Lizenz) | Bis zum Ende der bezahlten Laufzeit, danach wird er gelöscht. Er erhält den Athleten des Teams den bezahlten Zugang (Art. 6 Abs. 1 lit. f, Art. 17 Abs. 3 lit. e DSGVO). |
 | Serverprotokolle (Ziffer 3.5) | Für die Dauer der Protokollaufbewahrung unseres Cloud-Anbieters |
 | Antworten auf Trainingszuweisungen (Ziffer 3.2) | Bleiben dem Team zugeordnet gespeichert — auch nach dem Austritt aus dem Team und nach der Kontolöschung. Wünschen Sie die Löschung, wenden Sie sich an die in Ziffer 14 genannte Adresse. |
@@ -477,6 +480,8 @@ Redaktionelle Änderungen werden mit dem nächsten Update der App wirksam.
 **Fassung 1.2 (6. Dezember 2026):** Neu sind die Ziffern 15 bis 18 (Geschäftskontakte, Anfragen über die Website, Freigaben, Auftritte auf LinkedIn und Instagram) sowie die gekennzeichneten Zeilen in Ziffer 7 und der gekennzeichnete Absatz in Ziffer 8. Sie betreffen nicht die App. Für die Verarbeitung in der App ändert sich nichts; eine erneute Einwilligung in der App ist dafür nicht vorgesehen.
 
 **Ergänzung der Fassung 1.2 (22.12.2026):** Ziffer 3.2 nennt jetzt ausdrücklich zwei Werte, die die App bei Sprint-Einheiten aus Ihren Trainingsdaten berechnet (Intensität und Korrekturwert), Ziffer 3.3, dass der Trainer Ihres Teams sie sieht. Ziffer 9 nennt den Vermerk, der nach der Löschung eines Trainerkontos bis zum Ende der bezahlten Laufzeit bleibt. Neue Empfänger oder Zwecke kommen nicht hinzu; eine erneute Einwilligung ist dafür nicht vorgesehen. Die App übernimmt den Text mit der nächsten Fassung.
+
+**Widerrufsformular (23.12.2026):** Ziffer 3.4 beschreibt das Widerrufsformular auf unserer Website, Ziffer 9 die Speicherdauer dazu. Das betrifft nicht die App; eine erneute Einwilligung ist dafür nicht vorgesehen.
 
 ---
 
@@ -578,5 +583,5 @@ Auf unserer Website setzen wir kein Tracking-Pixel von LinkedIn oder Meta ein.
 
 ---
 
-*Stand: Dezember 2026 · Version 1.2, ergänzt am 22.12.2026*
+*Stand: Dezember 2026 · Version 1.2, ergänzt am 22.12.2026 und 23.12.2026*
 *VIFT Intervals – Alexander Braun, Solingen*
